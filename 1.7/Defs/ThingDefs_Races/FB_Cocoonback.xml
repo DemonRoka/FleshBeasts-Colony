@@ -76,6 +76,7 @@
       </li>
     </tools>
     <comps>
+      <li Class="FB.CompProperties_FleshbeastDraftable" />
       <li Class="FB.CompProperties_CocoonbackContainment">
         <maxCapacity>10</maxCapacity>
         <restoreIntervalTicks>2500</restoreIntervalTicks>

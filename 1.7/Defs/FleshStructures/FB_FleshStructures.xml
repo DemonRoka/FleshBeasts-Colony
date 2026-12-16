@@ -331,6 +331,17 @@
   </FB.FleshStructureDef>
 
   <FB.FleshStructureDef>
+    <defName>FB_Structure_BindingRoot</defName>
+    <embryoDef>FB_BindingRootEmbryo</embryoDef>
+    <labelKey>FB_ColonyBrain_Structure_BindingRoot_Label</labelKey>
+    <descriptionKey>FB_ColonyBrain_Structure_BindingRoot_Desc</descriptionKey>
+    <texPath>Things/Building/FB_Organic/BindingRoot/BindingRoot</texPath>
+    <drawSize>(1,1)</drawSize>
+    <cost>250</cost>
+    <fleshArchitectCategory>FB_FleshArchitect_Defense</fleshArchitectCategory>
+  </FB.FleshStructureDef>
+
+  <FB.FleshStructureDef>
     <defName>FB_Structure_MinionBroodseed</defName>
     <embryoDef>FB_MinionBroodseed</embryoDef>
     <labelKey>FB_ColonyBrain_Structure_MinionBroodseed_Label</labelKey>

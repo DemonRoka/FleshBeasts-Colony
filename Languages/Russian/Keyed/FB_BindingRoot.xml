@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FB_ColonyBrain_Structure_BindingRoot_Label>Сковывающий корень</FB_ColonyBrain_Structure_BindingRoot_Label>
+	<FB_ColonyBrain_Structure_BindingRoot_Desc>Вырастить сковывающий корень, который цепляет щупальцем чужаков поблизости и удерживает их. Три корня на одной цели сковывают её полностью. Подчиняется настройкам целей щупалец захвата.</FB_ColonyBrain_Structure_BindingRoot_Desc>
+	<FB_BindingRoot_Holding>Удерживает: {0}</FB_BindingRoot_Holding>
+	<FB_BindingRoot_Regrowing>Щупальце отрастает: {0} / {1} прочности</FB_BindingRoot_Regrowing>
+	<FB_BindingRoot_Containment>Сдерживание</FB_BindingRoot_Containment>
+	<FB_BindingRoot_ContainmentDesc>Включить или выключить захват целей этим корнем и всей его группой. Не зависит от автозахвата сердца; кого хватать, решают настройки целей щупалец захвата. При выключении удерживаемые цели отпускаются.</FB_BindingRoot_ContainmentDesc>
+	<FB_BindingRoot_ContainmentOff>Сдерживание выключено</FB_BindingRoot_ContainmentOff>
+	<FB_BindingRoot_Link>Связать корни</FB_BindingRoot_Link>
+	<FB_BindingRoot_LinkDesc>Объединить выбранные корни в группу с общим переключателем сдерживания.</FB_BindingRoot_LinkDesc>
+	<FB_BindingRoot_LinkSelectTwo>Выберите хотя бы два корня</FB_BindingRoot_LinkSelectTwo>
+	<FB_BindingRoot_AlreadyLinked>Корни уже в одной группе</FB_BindingRoot_AlreadyLinked>
+	<FB_BindingRoot_Unlink>Отвязать корень</FB_BindingRoot_Unlink>
+	<FB_BindingRoot_UnlinkDesc>Вывести корень из группы. Он сохранит текущее состояние сдерживания.</FB_BindingRoot_UnlinkDesc>
+	<FB_BindingRoot_SelectLinked>Выбрать связанные</FB_BindingRoot_SelectLinked>
+	<FB_BindingRoot_SelectLinkedDesc>Выбрать все корни этой группы.</FB_BindingRoot_SelectLinkedDesc>
+	<FB_BindingRoot_Linked>Корни связаны в группу: {0}</FB_BindingRoot_Linked>
+	<FB_BindingRoot_GroupInfo>Корней в группе: {0}</FB_BindingRoot_GroupInfo>
+</LanguageData>

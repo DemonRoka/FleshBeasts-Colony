@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="BuildingColonyFleshBase">
+		<defName>FB_BindingRoot</defName>
+		<label>binding root</label>
+		<description>A root organ that lashes a tendril onto nearby outsiders and holds them in place. Several roots on one target slow it down further, and three bind it completely. Struggling targets damage a random root holding them; a root that drops below half health loses its tendril until it regrows.</description>
+		<drawerType>MapMeshAndRealTime</drawerType>
+		<size>(1,1)</size>
+		<statBases>
+			<Beauty>-20</Beauty>
+			<MaxHitPoints>200</MaxHitPoints>
+		</statBases>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Building/FB_Organic/BindingRoot/BindingRoot</texPath>
+			<drawSize>(1.1,1.1)</drawSize>
+			<damageData>
+				<rect>(0.15, 0.15, 0.75, 0.75)</rect>
+				<scratches>
+					<li>Damage/FleshScratch1</li>
+					<li>Damage/FleshScratch2</li>
+					<li>Damage/FleshScratch3</li>
+				</scratches>
+			</damageData>
+		</graphicData>
+		<building>
+			<expandHomeArea>false</expandHomeArea>
+			<isTargetable>true</isTargetable>
+			<ai_combatDangerous>true</ai_combatDangerous>
+		</building>
+		<killedLeavingsRanges>
+			<Meat_Twisted>10~25</Meat_Twisted>
+		</killedLeavingsRanges>
+		<forceLeavingsAllowed>true</forceLeavingsAllowed>
+		<comps Inherit="False">
+			<li Class="FB.CompProperties_FleshRegeneration">
+				<ticksPerHeal>250</ticksPerHeal>
+				<ticksPerDamage>2000</ticksPerDamage>
+				<hemogelPerHeal>0.25</hemogelPerHeal>
+			</li>
+			<li Class="FB.CompProperties_OrganoidCopyCommands" />
+			<li Class="FB.CompProperties_MarkSelfForAbsorption" />
+			<li Class="FB.CompProperties_BindingRoot">
+				<boundHediff>FB_TendrilBound</boundHediff>
+			</li>
+			<li Class="FB.CompProperties_HemogelUpkeep">
+				<hemogelPerHour>0.3</hemogelPerHour>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="EmbryoStructureBase">
+		<defName>FB_BindingRootEmbryo</defName>
+		<label>binding root embryo</label>
+		<description>An immature root organ that will grow into a binding root.</description>
+		<size>(1,1)</size>
+		<comps>
+			<li Class="FB.CompProperties_EmbryoGrowth">
+				<totalMaturationTicks>6000</totalMaturationTicks>
+				<targetDef>FB_BindingRoot</targetDef>
+			</li>
+			<li Class="FB.CompProperties_HemogelUpkeep">
+				<hemogelPerHour>0.3</hemogelPerHour>
+			</li>
+		</comps>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Building/FB_Organic/BindingRoot/BindingRootEmbryo</texPath>
+			<drawSize>(1,1)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<HediffDef>
+		<defName>FB_TendrilBound</defName>
+		<label>bound by tendrils</label>
+		<description>Living tendrils of a binding root have latched onto this creature. The more roots hold it, the less it can move; three roots bind it completely.</description>
+		<hediffClass>FB.Hediff_TendrilBound</hediffClass>
+		<defaultLabelColor>(0.85, 0.45, 0.45)</defaultLabelColor>
+		<isBad>true</isBad>
+		<initialSeverity>1</initialSeverity>
+		<maxSeverity>20</maxSeverity>
+		<everCurableByItem>false</everCurableByItem>
+		<scenarioCanAdd>false</scenarioCanAdd>
+		<stages>
+			<li>
+				<label>entangled</label>
+				<statFactors>
+					<MoveSpeed>0.6</MoveSpeed>
+				</statFactors>
+			</li>
+			<li>
+				<minSeverity>1.99</minSeverity>
+				<label>restrained</label>
+				<statFactors>
+					<MoveSpeed>0.3</MoveSpeed>
+				</statFactors>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.3</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>2.99</minSeverity>
+				<label>fully bound</label>
+				<statFactors>
+					<MoveSpeed>0.1</MoveSpeed>
+				</statFactors>
+				<capMods>
+					<li>
+						<capacity>Manipulation</capacity>
+						<offset>-0.3</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
+</Defs>

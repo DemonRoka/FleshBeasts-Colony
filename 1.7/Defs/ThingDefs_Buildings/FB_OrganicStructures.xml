@@ -2446,10 +2446,6 @@
     <comps>
       <li Class="FB.CompProperties_FleshHoldingPlatformEntityHolder">
         <containmentFactor>1.15</containmentFactor>
-        <untetheredGraphicTexPath>Things/Building/FB_Organic/FleshHoldingPlatform/FleshHoldingPlatformUntethered</untetheredGraphicTexPath>
-        <tilingChainTexPath>Things/Building/FB_Organic/FleshHoldingPlatform/FleshHoldingPlatformVein</tilingChainTexPath>
-        <baseChainFastenerTexPath>Things/Building/FB_Organic/FleshHoldingPlatform/FleshHoldingPlatformFastener</baseChainFastenerTexPath>
-        <targetChainFastenerTexPath>Things/Building/FB_Organic/FleshHoldingPlatform/FleshHoldingPlatformFastener</targetChainFastenerTexPath>
         <entityLungeSoundHi>EntityChainHigh</entityLungeSoundHi>
         <entityLungeSoundLow>EntityChainLow</entityLungeSoundLow>
       </li>

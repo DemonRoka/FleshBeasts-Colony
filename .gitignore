@@ -1,4 +1,4 @@
-﻿# Codex local artifacts
+# Codex local artifacts
 .codex/
 CodexBackups/
 
@@ -667,3 +667,6 @@ docs/review-hediff-descriptions.md
 docs/review-command-descriptions.md
 tools/test-birth-pool.ps1
 FleshBeasts/FB/bash.exe.stackdump
+
+FleshBeasts/bin/
+FleshBeasts/obj/

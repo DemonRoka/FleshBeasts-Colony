@@ -40,4 +40,7 @@
   <FB_BloodTendril.label>blood tendril</FB_BloodTendril.label>
   <FB_BloodTendril.description>Carriers grow a tendril-organ in the throat. If the organ is intact, they can fire it from the mouth at a target a short distance away, pinning a living non-mechanical victim while drawing blood to satisfy hunger, replenish lost blood, and restore hemogen when applicable.</FB_BloodTendril.description>
   <FB_BloodTendril.labelShortAdj>blood-tendriled</FB_BloodTendril.labelShortAdj>
+  <FB_LocomotionTendrils.label>locomotion tendrils</FB_LocomotionTendrils.label>
+  <FB_LocomotionTendrils.description>Carriers barely use their legs. While moving, they lash tendrils out to the ground ahead and to the sides, latch on and haul the body forward, moving noticeably faster than normal.</FB_LocomotionTendrils.description>
+  <FB_LocomotionTendrils.labelShortAdj>tendril-striding</FB_LocomotionTendrils.labelShortAdj>
 </LanguageData>

@@ -190,4 +190,25 @@
       </li>
     </modExtensions>
   </GeneDef>
+  <GeneDef ParentName="BiomassBaseGene">
+    <defName>FB_LocomotionTendrils</defName>
+    <label>locomotion tendrils</label>
+    <labelShortAdj>tendril-striding</labelShortAdj>
+    <description>Carriers barely use their legs. While moving, they lash tendrils out to the ground ahead and to the sides, latch on and haul the body forward, moving noticeably faster than normal.</description>
+    <iconPath>UI/Icons/Genes/Gene_LocomotionTendrils</iconPath>
+    <geneClass>FB.Gene_LocomotionTendrils</geneClass>
+    <displayOrderInCategory>310</displayOrderInCategory>
+    <biostatArc>1</biostatArc>
+    <biostatMet>-1</biostatMet>
+    <biostatCpx>2</biostatCpx>
+    <statFactors>
+      <MoveSpeed>1.3</MoveSpeed>
+    </statFactors>
+    <modExtensions>
+      <li Class="FB.LocomotionTendrilsExtension">
+        <baseWidth>0.3</baseWidth>
+        <tipWidth>0.105</tipWidth>
+      </li>
+    </modExtensions>
+  </GeneDef>
 </Defs>

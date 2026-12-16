@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FB_ColonyBrain_Structure_BindingRoot_Label>Binding root</FB_ColonyBrain_Structure_BindingRoot_Label>
+	<FB_ColonyBrain_Structure_BindingRoot_Desc>Grow a binding root that latches a tendril onto nearby outsiders and holds them. Three roots on one target bind it completely. Obeys the grasping tendril target settings.</FB_ColonyBrain_Structure_BindingRoot_Desc>
+	<FB_BindingRoot_Holding>Holding: {0}</FB_BindingRoot_Holding>
+	<FB_BindingRoot_Regrowing>Tendril regrowing: {0} / {1} hit points</FB_BindingRoot_Regrowing>
+	<FB_BindingRoot_Containment>Containment</FB_BindingRoot_Containment>
+	<FB_BindingRoot_ContainmentDesc>Turn target capture on or off for this root and its whole group. Independent of the heart's auto-capture; the grasping tendril target settings decide who may be grabbed. Turning it off releases held targets.</FB_BindingRoot_ContainmentDesc>
+	<FB_BindingRoot_ContainmentOff>Containment off</FB_BindingRoot_ContainmentOff>
+	<FB_BindingRoot_Link>Link roots</FB_BindingRoot_Link>
+	<FB_BindingRoot_LinkDesc>Join the selected roots into a group with a shared containment switch.</FB_BindingRoot_LinkDesc>
+	<FB_BindingRoot_LinkSelectTwo>Select at least two roots</FB_BindingRoot_LinkSelectTwo>
+	<FB_BindingRoot_AlreadyLinked>The roots are already in one group</FB_BindingRoot_AlreadyLinked>
+	<FB_BindingRoot_Unlink>Unlink root</FB_BindingRoot_Unlink>
+	<FB_BindingRoot_UnlinkDesc>Remove this root from its group. It keeps its current containment state.</FB_BindingRoot_UnlinkDesc>
+	<FB_BindingRoot_SelectLinked>Select linked</FB_BindingRoot_SelectLinked>
+	<FB_BindingRoot_SelectLinkedDesc>Select every root in this group.</FB_BindingRoot_SelectLinkedDesc>
+	<FB_BindingRoot_Linked>Roots linked into a group: {0}</FB_BindingRoot_Linked>
+	<FB_BindingRoot_GroupInfo>Roots in group: {0}</FB_BindingRoot_GroupInfo>
+</LanguageData>

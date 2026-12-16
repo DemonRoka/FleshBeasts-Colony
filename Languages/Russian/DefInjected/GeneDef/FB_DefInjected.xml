@@ -52,4 +52,7 @@
   <FB_BloodTendril.label>кровавое щупальце</FB_BloodTendril.label>
   <FB_BloodTendril.description>В горле носителя вырастает орган-щупальце. Если он цел, носитель может выстрелить им изо рта в цель на небольшом расстоянии, удерживая живую немеханическую жертву и вытягивая кровь чтобы утолить голод, восполнить потерянную кровь и восстановить гемоген, если он есть.</FB_BloodTendril.description>
   <FB_BloodTendril.labelShortAdj>кроваво-щупальцевый</FB_BloodTendril.labelShortAdj>
+  <FB_LocomotionTendrils.label>щупальца передвижения</FB_LocomotionTendrils.label>
+  <FB_LocomotionTendrils.description>Носитель почти не пользуется ногами. На ходу он выстреливает щупальца в землю впереди и по сторонам, цепляется ими и подтягивает тело вперёд, передвигаясь заметно быстрее обычного.</FB_LocomotionTendrils.description>
+  <FB_LocomotionTendrils.labelShortAdj>щупальценогий</FB_LocomotionTendrils.labelShortAdj>
 </LanguageData>
