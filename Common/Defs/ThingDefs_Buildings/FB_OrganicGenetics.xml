@@ -32,6 +32,9 @@
         <destroyEffecter>MeatExplosionSmall</destroyEffecter>
       </li>
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
 
   <!-- Постройка: genophage cocoon (FB_GenophageCocoon) -->
@@ -191,6 +194,13 @@
         <ticksPerCycle>60000</ticksPerCycle>
         <maxBirths>10</maxBirths>
         <activeHemogelPerHour>1.5</activeHemogelPerHour>
+        <overlayTexPath>Things/Building/FB_Organic/GestationOrganoid/GestationOrganoid_Overlay</overlayTexPath>
+        <occupantOffsetX>-0.04</occupantOffsetX>
+        <headDrawOffsetZ>0.7</headDrawOffsetZ>
+        <headDrawScale>1</headDrawScale>
+        <animalAngle>-45</animalAngle>
+        <animalCutOffsetZ>0.36</animalCutOffsetZ>
+        <animalMaxDrawSize>3</animalMaxDrawSize>
       </li>
     </modExtensions>
     <comps>

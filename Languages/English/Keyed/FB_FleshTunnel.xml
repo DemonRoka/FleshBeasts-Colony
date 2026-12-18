@@ -4,6 +4,10 @@
   <FB_FleshTunnelCallAllHomeDesc>Order every available fleshbeast on this map to return through the tunnel to the source maw.</FB_FleshTunnelCallAllHomeDesc>
   <FB_FleshTunnelNoFleshbeastsToReturn>No available fleshbeasts on this map can return through the tunnel.</FB_FleshTunnelNoFleshbeastsToReturn>
   <FB_FleshTunnelCallAllHomeResult>Sent {0} fleshbeasts home through the tunnel. Skipped: {1}.</FB_FleshTunnelCallAllHomeResult>
+  <FB_FleshTunnelReturnFoodLabel>Send back food</FB_FleshTunnelReturnFoodLabel>
+  <FB_FleshTunnelReturnFoodDesc>Mark every item on this map that has nutrition - meals, raw food, feed and corpses - to be carried home through the tunnel, as if each were picked in the return window. Haulers bring them to the exit by themselves.</FB_FleshTunnelReturnFoodDesc>
+  <FB_FleshTunnelReturnFoodNothing>There is nothing with nutrition on this map that is not already marked to be sent through the tunnel.</FB_FleshTunnelReturnFoodNothing>
+  <FB_FleshTunnelReturnFoodResult>Marked {0} items with nutrition to be sent home through the tunnel.</FB_FleshTunnelReturnFoodResult>
   <FB_FleshTunnelCollapseExitLabel>Collapse tunnel</FB_FleshTunnelCollapseExitLabel>
   <FB_FleshTunnelCollapseExitDesc>Collapse this tunnel exit and the entire linked tunnel, permanently destroying its location. Everything left there will be lost.</FB_FleshTunnelCollapseExitDesc>
   <FB_FleshTunnelCollapseExitConfirm>Collapse the entire flesh tunnel? This will destroy the exit, collapse the source connection, and permanently remove the linked location. All pawns and objects left there will be lost.</FB_FleshTunnelCollapseExitConfirm>

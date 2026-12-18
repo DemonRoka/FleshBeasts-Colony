@@ -75,6 +75,9 @@
       <hemogelPerHour>0.7</hemogelPerHour>
     </li>
   </comps>
+  <modExtensions>
+    <li Class="FB.RandomMirrorExtension" />
+  </modExtensions>
 </ThingDef>
 
   <!-- Building: capture nerve node embryo (FB_CaptureNerveNodeEmbryo) -->
@@ -101,5 +104,8 @@
       <texPath>Things/Building/FB_Organic/CaptureNerveNode/CaptureNerveNodeEmbryo</texPath>
       <drawSize>(1,1)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
 </Defs>

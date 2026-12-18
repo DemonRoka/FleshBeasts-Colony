@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<FB_TendrilBound.label>опутан щупальцами</FB_TendrilBound.label>
-	<FB_TendrilBound.description>За это существо зацепились живые щупальца сковывающего корня. Чем больше корней его держат, тем хуже оно двигается; три корня сковывают его полностью.</FB_TendrilBound.description>
+	<FB_TendrilBound.description>За это существо зацепились живые щупальца сковывающего корня. Чем больше корней его держат, тем хуже оно двигается. Сколько корней нужно, чтобы сковать его полностью, зависит от веса: человека — три.</FB_TendrilBound.description>
 	<FB_TendrilBound.stages.0.label>опутан</FB_TendrilBound.stages.0.label>
 	<FB_TendrilBound.stages.1.label>связан</FB_TendrilBound.stages.1.label>
 	<FB_TendrilBound.stages.2.label>скован</FB_TendrilBound.stages.2.label>

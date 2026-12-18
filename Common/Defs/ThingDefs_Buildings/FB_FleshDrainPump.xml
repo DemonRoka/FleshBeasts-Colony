@@ -12,7 +12,7 @@
 		<size>(1,1)</size>
 		<rotatable>false</rotatable>
 		<graphicData>
-			<texPath>Things/Building/FB_Drain/FleshDrainPump</texPath>
+			<texPath>Things/Building/FB_Mech/FleshDrainPump/FleshDrainPump</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(1,1)</drawSize>
 			<shadowData>

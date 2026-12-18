@@ -44,7 +44,7 @@
 			</li>
 		</damageMultipliers>
 		<graphicData>
-			<texPath>Things/Building/FB_Mech/Necrotizer</texPath>
+			<texPath>Things/Building/FB_Mech/Necrotizer/Necrotizer</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<shadowData>

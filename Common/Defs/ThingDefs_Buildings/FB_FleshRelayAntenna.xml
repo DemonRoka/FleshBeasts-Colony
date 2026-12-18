@@ -12,7 +12,7 @@
 		<size>(3,3)</size>
 		<rotatable>false</rotatable>
 		<graphicData>
-			<texPath>Things/Building/FB_Organic/RelayAntenna/RelayAntenna</texPath>
+			<texPath>Things/Building/FB_Mech/RelayAntenna/RelayAntenna</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(3,3)</drawSize>
 			<shadowData>
@@ -61,15 +61,15 @@
 				<stages>
 					<li>
 						<minProgress>0.34</minProgress>
-						<texPath>Things/Building/FB_Organic/RelayAntenna/RelayAntenna_Fill1</texPath>
+						<texPath>Things/Building/FB_Mech/RelayAntenna/RelayAntenna_Fill1</texPath>
 					</li>
 					<li>
 						<minProgress>0.67</minProgress>
-						<texPath>Things/Building/FB_Organic/RelayAntenna/RelayAntenna_Fill2</texPath>
+						<texPath>Things/Building/FB_Mech/RelayAntenna/RelayAntenna_Fill2</texPath>
 					</li>
 					<li>
 						<minProgress>1</minProgress>
-						<texPath>Things/Building/FB_Organic/RelayAntenna/RelayAntenna_Fill3</texPath>
+						<texPath>Things/Building/FB_Mech/RelayAntenna/RelayAntenna_Fill3</texPath>
 					</li>
 				</stages>
 			</li>

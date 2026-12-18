@@ -30,11 +30,4 @@
     <allowLinkedRelay>true</allowLinkedRelay>
   </FB.FleshStructureAccessDef>
 
-  <FB.FleshStructureAccessDef>
-    <defName>FB_StructureAccess_ColonyBrain</defName>
-    <paymentBuildings>
-      <li>FB_ColonyHeart</li>
-    </paymentBuildings>
-  </FB.FleshStructureAccessDef>
-
 </Defs>

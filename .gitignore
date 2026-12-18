@@ -660,6 +660,7 @@ tools/claude-set-gemini-key.ps1
 docs/claude-agent-setup.md
 docs/claude-settings.example.json
 docs/claude-skills/
+docs/claude-agents/
 tools/install-claude-skills.cmd
 docs/lore-horax.md
 docs/review-fleshbeasts-descriptions.md

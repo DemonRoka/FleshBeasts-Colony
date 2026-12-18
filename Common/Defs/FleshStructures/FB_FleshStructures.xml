@@ -545,8 +545,7 @@
     <requiredCorpseDefs>
       <li>Human</li>
     </requiredCorpseDefs>
-    <access>FB_StructureAccess_ColonyBrain</access>
-    <protectHeartReserve>false</protectHeartReserve>
+    <access>FB_StructureAccess_Architect</access>
   </FB.FleshStructureDef>
 
 </Defs>

@@ -12,7 +12,7 @@
 		<size>(1,1)</size>
 		<rotatable>false</rotatable>
 		<graphicData>
-			<texPath>Things/Building/FB_Drain/NeuronSuppressor</texPath>
+			<texPath>Things/Building/FB_Mech/NeuronSuppressor/NeuronSuppressor</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 			<drawSize>(1,1)</drawSize>
 			<shadowData>

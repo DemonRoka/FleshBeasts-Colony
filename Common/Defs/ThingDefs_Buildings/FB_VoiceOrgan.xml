@@ -105,6 +105,9 @@
         <hemogelPerHour>0.2</hemogelPerHour>
       </li>
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
 
 </Defs>

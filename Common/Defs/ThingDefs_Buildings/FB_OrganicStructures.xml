@@ -897,6 +897,9 @@
       <drawSize>(1,1)</drawSize>
     </graphicData>
     <uiIconPath>Things/Building/FB_Organic/HemogelSac/HemogelSac</uiIconPath>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Hemogel Cistern (FB_HemogelCistern) -->
   <ThingDef ParentName="BuildingColonyFleshBase">
@@ -931,6 +934,9 @@
     <drawSize>2.4</drawSize>
   </graphicData>
   <uiIconPath>Things/Building/FB_Organic/HemogelCistern/HemogelCistern</uiIconPath>
+  <modExtensions>
+    <li Class="FB.RandomMirrorExtension" />
+  </modExtensions>
 </ThingDef>
   <!-- Постройка: Hemogel Reservoir (FB_HemogelReservoir) -->
   <ThingDef ParentName="BuildingColonyFleshBase">
@@ -965,6 +971,9 @@
     <drawSize>3.5</drawSize>
   </graphicData>
   <uiIconPath>Things/Building/FB_Organic/HemogelReservoir/HemogelReservoir</uiIconPath>
+  <modExtensions>
+    <li Class="FB.RandomMirrorExtension" />
+  </modExtensions>
 </ThingDef>
   <!-- Постройка: Photosynthetic Fleshleaf (FB_PhotosyntheticFleshleaf) -->
   <ThingDef ParentName="BuildingColonyFleshBaseAnimation">
@@ -1231,6 +1240,9 @@
         <hemogelPerHour>0.2</hemogelPerHour>
       </li>
   </comps>
+  <modExtensions>
+    <li Class="FB.RandomMirrorExtension" />
+  </modExtensions>
 </ThingDef>
   <!-- Постройка: Galvanic Cyst (FB_GalvanicCyst) -->
   <ThingDef ParentName="BuildingColonyFleshBase">
@@ -1271,6 +1283,9 @@
         <transmitsPower>true</transmitsPower>
       </li>
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Geoferrite Gland (FB_GeoferriteGland) -->
   <ThingDef ParentName="BuildingColonyFleshBase">
@@ -1309,6 +1324,9 @@
         <bioferritePerDay>4</bioferritePerDay>
       </li>
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Feeder (FB_Feeder) -->
   <ThingDef ParentName="BuildingColonyFleshBaseAnimation">
@@ -1653,6 +1671,9 @@
       <roamerCanOpen>true</roamerCanOpen>
     </building>
     <fillPercent>0.4</fillPercent>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Storage Cavity (FB_StorageCavity) -->
   <ThingDef ParentName="BuildingColonyFleshBase">
@@ -1800,6 +1821,9 @@
     <killedLeavingsRanges>
       <Meat_Twisted>200~300</Meat_Twisted>
     </killedLeavingsRanges>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: floor maw trap (FB_FloorMawTrap) -->
   <ThingDef ParentName="BuildingColonyFleshBase">
@@ -2021,6 +2045,7 @@
       </li>
     </comps>
     <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
       <li Class="FB.GasVentExtension">
         <releaseReservePerPulse>5</releaseReservePerPulse>
         <releaseIntervalTicks>100</releaseIntervalTicks>
@@ -2106,6 +2131,9 @@
         <hemogelPerHour>0.3</hemogelPerHour>
       </li>
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Thermoregulator (FB_Thermoregulator) -->
   <ThingDef ParentName="BuildingColonyFleshBaseAnimation">
@@ -2416,6 +2444,9 @@
         <destroyEffecter>MeatExplosionSmall</destroyEffecter>
       </li>
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Building: flesh holding platform (FB_FleshHoldingPlatform) -->
   <ThingDef ParentName="HoldingPlatformBase">
@@ -2507,6 +2538,9 @@
       </li>
       <li Class="FB.CompProperties_MarkSelfForAbsorption" />
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
 
   <!-- Building: synaptic inhibitor (FB_SynapticInhibitor) -->
@@ -2552,6 +2586,9 @@
       </li>
       <li Class="FB.CompProperties_MarkSelfForAbsorption" />
     </comps>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
 
   <!-- Building: psychic lure antenna (FB_PsychicLureAntenna) -->

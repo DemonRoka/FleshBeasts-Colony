@@ -133,6 +133,9 @@
       <texPath>Things/Building/FB_Organic/HemogelSac/EmbryoHemogelSac</texPath>
       <drawSize>(1,1)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Hemogel Cistern Embryo (FB_HemogelCisternEmbryo) -->
   <ThingDef ParentName="EmbryoStructureBase">
@@ -154,6 +157,9 @@
       <texPath>Things/Building/FB_Organic/HemogelCistern/HemogelCisternEmbryo</texPath>
       <drawSize>(2,2)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Hemogel Reservoir Embryo (FB_HemogelReservoirEmbryo) -->
   <ThingDef ParentName="EmbryoStructureBase">
@@ -175,6 +181,9 @@
       <texPath>Things/Building/FB_Organic/HemogelReservoir/HemogelReservoirEmbryo</texPath>
       <drawSize>(3,3)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Defender Incubator Embryo (FB_DefenderIncubatorEmbryo) -->
   <ThingDef ParentName="EmbryoStructureBase">
@@ -299,6 +308,9 @@
       <texPath>Things/Building/FB_Organic/CapillaryTrawler/CapillaryTrawlerEmbryo</texPath>
       <drawSize>(2,2)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <ThingDef ParentName="EmbryoStructureBase">
     <defName>FB_GalvanicCystEmbryo</defName>
@@ -319,6 +331,9 @@
       <texPath>Things/Building/FB_Organic/GalvanicCyst/GalvanicCystEmbryo</texPath>
       <drawSize>(1,1)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <ThingDef ParentName="EmbryoStructureBase">
     <defName>FB_GeoferriteGlandEmbryo</defName>
@@ -343,6 +358,9 @@
       <texPath>Things/Building/FB_Organic/GeoferriteGland/GeoferriteGlandEmbryo</texPath>
       <drawSize>(4,4)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <ThingDef ParentName="EmbryoStructureBase">
     <defName>FB_FleshTunnelMawEmbryo</defName>
@@ -363,6 +381,9 @@
       <texPath>Things/Building/FB_Organic/FleshTunnel/FleshTunnelMawEmbryo</texPath>
       <drawSize>(5,5)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Embryonic Spitter (FB_EmbryonicSpitter) -->
   <ThingDef ParentName="EmbryoStructureBase">
@@ -426,6 +447,9 @@
       <texPath>Things/Building/FB_Organic/SporeCradle/EmbryoSporeCradle</texPath>
       <drawSize>(2,2)</drawSize>
     </graphicData>
+    <modExtensions>
+      <li Class="FB.RandomMirrorExtension" />
+    </modExtensions>
   </ThingDef>
   <!-- Постройка: Sun Flower Embryo (FB_FleshSunFlowerEmbryo) -->
   <ThingDef ParentName="EmbryoStructureBase">

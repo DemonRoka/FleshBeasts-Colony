@@ -1,4 +1,4 @@
-﻿<ModMetaData>
+<ModMetaData>
   <name>Fleshbeast Colony</name>
   <description>Развивайте колонию как единый живой организм. Выращивайте органы и биошматов, перерабатывайте органику в гемогель, изменяйте тела и сохраняйте гены. Распространяйте плоть по планете, связывайте аванпосты общей сетью и создавайте луну плоти с собственной внутренней колонией.
 
@@ -10,6 +10,7 @@ This mod expands the fleshbeasts from RimWorld: Anomaly with living structures, 
   <author>DemobRoka</author>
   <packageId>FB.DemobRoka</packageId>
   <supportedVersions>
+    <li>1.6</li>
     <li>1.7</li>
   </supportedVersions>
   <modDependencies>
