@@ -10,6 +10,7 @@
   <FB_CarapaceExcavatorRegrowAtHeart.reportString>regrowing digging plates.</FB_CarapaceExcavatorRegrowAtHeart.reportString>
   <FB_CocoonbackCapturePawn.reportString>sealing TargetA inside the cocoon</FB_CocoonbackCapturePawn.reportString>
   <FB_CocoonbackReleasePawn.reportString>releasing a captive</FB_CocoonbackReleasePawn.reportString>
+  <FB_FerrimawChew.reportString>chewing TargetA.</FB_FerrimawChew.reportString>
   <FB_FerrimawConsumeSteel.reportString>consuming metal.</FB_FerrimawConsumeSteel.reportString>
   <FB_FinishFrame.reportString>building TargetA.</FB_FinishFrame.reportString>
   <FB_FleshColonyConsumeHemogelAtHeart.reportString>absorbing hemogel from TargetA.</FB_FleshColonyConsumeHemogelAtHeart.reportString>

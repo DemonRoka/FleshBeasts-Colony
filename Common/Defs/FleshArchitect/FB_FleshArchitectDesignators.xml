@@ -206,6 +206,10 @@
       <li>FB_CelestialUmbilicusMoonExit</li>
       <li>FB_FleshTunnelMaw</li>
       <li>FB_FleshTunnelExit</li>
+      <li>FB_FleshShaft</li>
+      <li>FB_FleshShaftEmbryo</li>
+      <li>FB_FleshCrawlway</li>
+      <li>FB_FleshCrawlwayEmbryo</li>
     </forbiddenRelocationThingDefs>
     <order>75</order>
   </FB.FleshArchitectDesignatorDef>
@@ -259,6 +263,10 @@
       <li>FB_CelestialUmbilicusMoonExit</li>
       <li>FB_FleshTunnelMaw</li>
       <li>FB_FleshTunnelExit</li>
+      <li>FB_FleshShaft</li>
+      <li>FB_FleshShaftEmbryo</li>
+      <li>FB_FleshCrawlway</li>
+      <li>FB_FleshCrawlwayEmbryo</li>
     </forbiddenRelocationThingDefs>
     <order>3</order>
   </FB.FleshArchitectDesignatorDef>

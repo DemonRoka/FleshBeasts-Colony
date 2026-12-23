@@ -105,7 +105,16 @@
   <FB_PlanetaryNetworkAmbushesDesc>Выращивайте засадные лагеря на покрытых плотью клетках выбранной сети. Они увеличивают добычу гемогеля и накапливают трофеи; посещать лагеря нельзя.</FB_PlanetaryNetworkAmbushesDesc>
   <FB_PlanetaryNetworkFacilitySourceRequiredDesc>Выберите аванпост плоти через полосу резерва, прежде чем строить планетарные органы или засадные лагеря.</FB_PlanetaryNetworkFacilitySourceRequiredDesc>
   <FB_PlanetaryNetworkBuildFacility>Построить {0}</FB_PlanetaryNetworkBuildFacility>
-  <FB_PlanetaryNetworkBuildFacilityDesc>Вырастить сооружение на свободной покрытой плотью клетке этой сети, для которой не открыта карта местности. Расход: {1} гемогеля. Множитель добычи на клетке: x{2}. После постройки открыть карту этой территории нельзя.</FB_PlanetaryNetworkBuildFacilityDesc>
+  <FB_PlanetaryNetworkBuildFacilityDesc>{DESCRIPTION}
+
+Расход: {COST} гемогеля.{EFFECTS}
+
+Растёт на свободной покрытой плотью клетке этой сети без открытой карты. После постройки открыть карту этой территории нельзя.</FB_PlanetaryNetworkBuildFacilityDesc>
+  <FB_PlanetaryNetworkFacilityEffectExtraction>На этой клетке добыча гемогеля x{0}.</FB_PlanetaryNetworkFacilityEffectExtraction>
+  <FB_PlanetaryNetworkFacilityEffectDefense>Защищает клетки мира в радиусе {0}, сильнее всего - свою.</FB_PlanetaryNetworkFacilityEffectDefense>
+  <FB_PlanetaryNetworkFacilityEffectAmbush>Срок между засадами в сутках: {0}–{1}. Добыча богаче рядом с чужими поселениями и там, где вокруг меньше плоти.</FB_PlanetaryNetworkFacilityEffectAmbush>
+  <FB_PlanetaryNetworkFacilityEffectMinerals>Расходует до {0} биомассы в час. Руда копится на складе и уходит караванами в аванпост.</FB_PlanetaryNetworkFacilityEffectMinerals>
+  <FB_PlanetaryNetworkFacilityEffectTunnel>Каждый проход оплачивается отдельно, от {0} гемогеля и дороже с расстоянием.</FB_PlanetaryNetworkFacilityEffectTunnel>
   <FB_PlanetaryNetworkBuildFacilityTooltip>{0}
 Цена: {1} гемогеля
 Добыча клетки: x{2}</FB_PlanetaryNetworkBuildFacilityTooltip>
@@ -197,7 +206,6 @@
   <FB_FleshSupplyCaravanTargetTooltip>Доставка в {0}
 Груз: {1} кг</FB_FleshSupplyCaravanTargetTooltip>
   <FB_FleshSupplyCaravanLaunched>Караван снабжения из {0} тварей вышел с {1} стаками груза в {2}.</FB_FleshSupplyCaravanLaunched>
-  <FB_FleshSupplyCaravanArrived>Караван снабжения доставил {0} стаков добычи в {2}. Его носильщики ({1}) растворились в аванпосте.</FB_FleshSupplyCaravanArrived>
   <FB_FleshSupplyCaravanReturned>Караван снабжения вернулся и выгрузил {0} стаков обратно на склад, откуда вышел.</FB_FleshSupplyCaravanReturned>
   <FB_FleshSupplyCaravanRerouted>Караван снабжения потерял точку доставки и несёт груз обратно на клетку {0}.</FB_FleshSupplyCaravanRerouted>
   <FB_FleshSupplyCaravanLost>Каравану снабжения оказалось некуда выгрузиться, и {0} стаков добычи потеряно.</FB_FleshSupplyCaravanLost>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FB_FleshShaft.label>flesh shaft</FB_FleshShaft.label>
+	<FB_FleshShaft.description>A living channel grown through a cave passage. It joins the hemogel networks above and below, spreads flesh from both ends and lets the flesh architect work on either map. It also keeps a flesh burrow from caving in. Both ends die together; the passage itself stays open.</FB_FleshShaft.description>
+	<FB_FleshShaftEmbryo.label>flesh shaft embryo</FB_FleshShaftEmbryo.label>
+	<FB_FleshShaftEmbryo.description>An immature organ that will grow into a flesh shaft. Nobody can use the passage under it until it matures.</FB_FleshShaftEmbryo.description>
+	<FB_FleshCrawlway.label>flesh crawlway</FB_FleshCrawlway.label>
+	<FB_FleshCrawlway.description>A narrow living passage grown from below. It surfaces at the same coordinates on the map above, or at the nearest free spot, and only carries pawns and goods between the two maps. If one end dies, so does the other.</FB_FleshCrawlway.description>
+	<FB_FleshCrawlwayEmbryo.label>flesh crawlway embryo</FB_FleshCrawlwayEmbryo.label>
+	<FB_FleshCrawlwayEmbryo.description>An immature organ boring its way up to the surface.</FB_FleshCrawlwayEmbryo.description>
+</LanguageData>

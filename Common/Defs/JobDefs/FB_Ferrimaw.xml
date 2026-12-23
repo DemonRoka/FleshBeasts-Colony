@@ -3,7 +3,12 @@
   <!-- Задание: FB_FerrimawConsumeSteel -->
   <JobDef>
     <defName>FB_FerrimawConsumeSteel</defName>
-    <driverClass>FB.JobDriver_FerrimawConsumeSteel</driverClass>
+    <driverClass>FB.JobDriver_FerrimawChew</driverClass>
     <reportString>consuming metal.</reportString>
+  </JobDef>
+  <JobDef>
+    <defName>FB_FerrimawChew</defName>
+    <driverClass>FB.JobDriver_FerrimawChew</driverClass>
+    <reportString>chewing TargetA.</reportString>
   </JobDef>
 </Defs>

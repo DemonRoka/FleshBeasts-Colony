@@ -2,7 +2,12 @@
 <LanguageData>
 
   <FB_Onboarding_StepCounter>Step {0} of {1}</FB_Onboarding_StepCounter>
-  <FB_Onboarding_Disable>Don't show hints</FB_Onboarding_Disable>
+  <FB_Onboarding_Skip>Skip hints in this game</FB_Onboarding_Skip>
+  <FB_Onboarding_SkipDesc>Hides the hints in this save only. They will be offered again in your next new game, and can be restarted at any time from the mod settings.</FB_Onboarding_SkipDesc>
+  <FB_Onboarding_Disable>Never show hints</FB_Onboarding_Disable>
+  <FB_Onboarding_DisableDesc>Turns hints off for all games. You can turn them back on, or restart them, in the mod settings.</FB_Onboarding_DisableDesc>
+  <FB_Onboarding_Replay_Next>Next step</FB_Onboarding_Replay_Next>
+  <FB_Onboarding_Replay_Finish>Finish</FB_Onboarding_Replay_Finish>
 
   <FB_Onboarding_Step1_Header>Grow a {0}</FB_Onboarding_Step1_Header>
   <FB_Onboarding_Step1_Text>Your colony is one living organism, and the {0} is its core.\n\nEarly on, hemogel has two main sources. Passively, through living flesh spreading over the map: production is slow and depends on the territory's condition. And from corpses - one body is worth hours of passive absorption. Don't burn or bury your dead, they are your food.\n\nBut the organism has nothing to digest with and cannot shape complex organs yet. It needs a {1}. Flesh Architect -&gt; "{3}" tab -&gt; {1}: point at a humanlike corpse lying on colony flesh, then pick a spot. The {0} pays {2} hemogel.</FB_Onboarding_Step1_Text>
@@ -31,5 +36,10 @@
   <FB_ShowOnboardingHintsDesc>After your first colony heart, shows a short hint sequence in the corner of the screen: how the colony feeds itself, how to grow a colony brain, and how to grow a colony stomach.</FB_ShowOnboardingHintsDesc>
   <FB_ShowMoonOnboardingHints>Hints: flesh moon</FB_ShowMoonOnboardingHints>
   <FB_ShowMoonOnboardingHintsDesc>On your first visit to a flesh moon, shows a short hint sequence in the corner of the screen: how to gain control of the moon and how to set up digesting bodies in its acid. Independent from the colony development hints.</FB_ShowMoonOnboardingHintsDesc>
+
+  <FB_RestartOnboarding>Restart the tutorial</FB_RestartOnboarding>
+  <FB_RestartOnboardingDesc>Turns both hint sequences back on and restarts them in the current game. If the colony already has the organs from the hints, the steps are replayed one by one with the "Next step" button. Outside a game, it just turns the hints back on for your next new game.</FB_RestartOnboardingDesc>
+  <FB_RestartOnboardingDone>The tutorial has been restarted.</FB_RestartOnboardingDone>
+  <FB_RestartOnboardingDoneMenu>Hints are turned on and will be shown in your next new game.</FB_RestartOnboardingDoneMenu>
 
 </LanguageData>

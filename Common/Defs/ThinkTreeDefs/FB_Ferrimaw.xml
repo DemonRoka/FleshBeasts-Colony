@@ -8,7 +8,7 @@
         <li Class="ThinkNode_Subtree">
           <treeDef>LordDuty</treeDef>
         </li>
-        <li Class="FB.JobGiver_FerrimawConsumeSteel" />
+        <li Class="FB.JobGiver_FerrimawWorkBills" />
         <li Class="ThinkNode_Tagger">
           <tagToGive>Idle</tagToGive>
           <subNodes>

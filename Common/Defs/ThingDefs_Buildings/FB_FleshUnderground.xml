@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="BuildingColonyFleshBase">
+		<defName>FB_FleshShaft</defName>
+		<label>flesh shaft</label>
+		<description>A living channel grown through a cave passage. It joins the hemogel networks above and below, spreads flesh from both ends and lets the flesh architect work on either map. It also keeps a flesh burrow from caving in. Both ends die together; the passage itself stays open.</description>
+		<researchPrerequisites>
+			<li>FB_FleshTunneling</li>
+		</researchPrerequisites>
+		<thingClass>FB.Building_FleshShaft</thingClass>
+		<bringAlongOnGravship>false</bringAlongOnGravship>
+		<size>(3,3)</size>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Building/FB_Organic/FleshShaft/FleshShaft</texPath>
+			<shaderType>Transparent</shaderType>
+			<drawSize>(4,4)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/FB_Organic/FleshShaft/FleshShaft</uiIconPath>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
+		<passability>Standable</passability>
+		<fillPercent>0</fillPercent>
+		<blockWind>false</blockWind>
+		<statBases>
+			<MaxHitPoints>500</MaxHitPoints>
+			<Beauty>-20</Beauty>
+			<Flammability>0.7</Flammability>
+		</statBases>
+		<killedLeavingsRanges>
+			<Meat_Twisted>60~100</Meat_Twisted>
+		</killedLeavingsRanges>
+		<forceLeavingsAllowed>true</forceLeavingsAllowed>
+		<building>
+			<isEdifice>false</isEdifice>
+		</building>
+		<modExtensions>
+			<li Class="FB.FleshShaftExtension">
+				<fleshSpreadRadius>5.9</fleshSpreadRadius>
+			</li>
+		</modExtensions>
+		<comps Inherit="False">
+			<li Class="FB.CompProperties_FleshRegeneration">
+				<ticksPerHeal>500</ticksPerHeal>
+				<ticksPerDamage>2000</ticksPerDamage>
+				<hemogelPerHeal>1</hemogelPerHeal>
+			</li>
+			<li Class="FB.CompProperties_MarkSelfForAbsorption" />
+			<li Class="FB.CompProperties_HemogelUpkeep">
+				<hemogelPerHour>0.5</hemogelPerHour>
+			</li>
+			<li Class="FB.CompProperties_FleshNoGrowAreaCleaner">
+				<cleanIntervalTicks>500</cleanIntervalTicks>
+				<maxCellsPerCheck>3</maxCellsPerCheck>
+				<terrainDefsToClean>
+					<li>Flesh</li>
+					<li>FleshVeins</li>
+					<li>RootFlesh</li>
+					<li>RootFleshVeins</li>
+				</terrainDefsToClean>
+			</li>
+			<li Class="FB.CompProperties_FleshmassSpawner">
+				<spawnIntervalTicks>500</spawnIntervalTicks>
+				<thingDefToSpawn>Fleshmass</thingDefToSpawn>
+				<terrainDefsToSpawn>
+					<li>Flesh</li>
+					<li>FleshVeins</li>
+				</terrainDefsToSpawn>
+				<terrainDefsToRemove>
+					<li>Flesh</li>
+					<li>FleshVeins</li>
+					<li>RootFlesh</li>
+					<li>RootFleshVeins</li>
+				</terrainDefsToRemove>
+				<thingDefsForbiddenToRemove>
+					<li>FB_FleshTunnelExit</li>
+					<li>FB_ColonyHeart</li>
+				</thingDefsForbiddenToRemove>
+			</li>
+			<li Class="FB.CompProperties_FleshmassAutoBuilder">
+				<organicMaxWallThickness>2</organicMaxWallThickness>
+				<wallDef>Fleshmass</wallDef>
+				<floorDefs>
+					<li>Flesh</li>
+					<li>FleshVeins</li>
+				</floorDefs>
+				<buildIntervalTicks>100</buildIntervalTicks>
+				<autoBuildLabel>FB_AutoGrowthLabel</autoBuildLabel>
+				<autoBuildIconPath>UI/Commands/AutoGrowth</autoBuildIconPath>
+			</li>
+			<li Class="FB.CompProperties_FleshmassBoneWallUpgrader">
+				<upgradeDesignation>FleshmassBoneWallPlan</upgradeDesignation>
+				<sourceWallDef>Fleshmass</sourceWallDef>
+				<reinforcedWallDef>FB_ReinforcedFleshmassWall</reinforcedWallDef>
+				<requiredResearch>FB_FleshmassBoneWallReinforcement</requiredResearch>
+				<hemogelCost>20</hemogelCost>
+				<checkIntervalTicks>100</checkIntervalTicks>
+				<maxUpgradesPerCheck>1</maxUpgradesPerCheck>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<ThingDef ParentName="EmbryoStructureBase">
+		<defName>FB_FleshShaftEmbryo</defName>
+		<label>flesh shaft embryo</label>
+		<description>An immature organ that will grow into a flesh shaft. Nobody can use the passage under it until it matures.</description>
+		<thingClass>FB.Building_FleshShaftEmbryo</thingClass>
+		<bringAlongOnGravship>false</bringAlongOnGravship>
+		<size>(3,3)</size>
+		<altitudeLayer>BuildingOnTop</altitudeLayer>
+		<drawerType>MapMeshOnly</drawerType>
+		<blockWind>false</blockWind>
+		<comps>
+			<li Class="FB.CompProperties_EmbryoGrowth">
+				<totalMaturationTicks>12000</totalMaturationTicks>
+				<targetDef>FB_FleshShaft</targetDef>
+				<requiresFleshGround>false</requiresFleshGround>
+				<overCavePassage>true</overCavePassage>
+			</li>
+			<li Class="FB.CompProperties_HemogelUpkeep">
+				<hemogelPerHour>0.3</hemogelPerHour>
+			</li>
+		</comps>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Building/FB_Organic/FleshShaft/FleshShaftEmbryo</texPath>
+			<shaderType>Transparent</shaderType>
+			<drawSize>(3.4,3.4)</drawSize>
+		</graphicData>
+	</ThingDef>
+
+	<ThingDef ParentName="BuildingColonyFleshBase">
+		<defName>FB_FleshCrawlway</defName>
+		<label>flesh crawlway</label>
+		<description>A narrow living passage grown from below. It surfaces at the same coordinates on the map above, or at the nearest free spot, and only carries pawns and goods between the two maps. If one end dies, so does the other.</description>
+		<researchPrerequisites>
+			<li>FB_FleshTunneling</li>
+		</researchPrerequisites>
+		<thingClass>FB.Building_FleshCrawlway</thingClass>
+		<bringAlongOnGravship>false</bringAlongOnGravship>
+		<size>(2,2)</size>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Building/FB_Organic/FleshCrawlway/FleshCrawlway</texPath>
+			<shaderType>Transparent</shaderType>
+			<drawSize>(2.6,2.6)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/FB_Organic/FleshCrawlway/FleshCrawlway</uiIconPath>
+		<fillPercent>0.4</fillPercent>
+		<statBases>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Beauty>-15</Beauty>
+			<Flammability>0.7</Flammability>
+		</statBases>
+		<killedLeavingsRanges>
+			<Meat_Twisted>30~50</Meat_Twisted>
+		</killedLeavingsRanges>
+		<forceLeavingsAllowed>true</forceLeavingsAllowed>
+		<inspectorTabs>
+			<li>ITab_ContentsMapPortal</li>
+		</inspectorTabs>
+		<modExtensions>
+			<li Class="FB.RandomMirrorExtension" />
+		</modExtensions>
+	</ThingDef>
+
+	<ThingDef ParentName="EmbryoStructureBase">
+		<defName>FB_FleshCrawlwayEmbryo</defName>
+		<label>flesh crawlway embryo</label>
+		<description>An immature organ boring its way up to the surface.</description>
+		<thingClass>FB.Building_FleshCrawlwayEmbryo</thingClass>
+		<bringAlongOnGravship>false</bringAlongOnGravship>
+		<size>(2,2)</size>
+		<comps>
+			<li Class="FB.CompProperties_EmbryoGrowth">
+				<totalMaturationTicks>7500</totalMaturationTicks>
+				<targetDef>FB_FleshCrawlway</targetDef>
+				<requiresFleshGround>false</requiresFleshGround>
+				<undergroundOnly>true</undergroundOnly>
+			</li>
+			<li Class="FB.CompProperties_HemogelUpkeep">
+				<hemogelPerHour>0.3</hemogelPerHour>
+			</li>
+		</comps>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<texPath>Things/Building/FB_Organic/FleshCrawlway/FleshCrawlwayEmbryo</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<modExtensions>
+			<li Class="FB.RandomMirrorExtension" />
+		</modExtensions>
+	</ThingDef>
+
+</Defs>

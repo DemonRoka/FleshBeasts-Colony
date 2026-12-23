@@ -6,6 +6,9 @@
     <thinkRoot Class="FB.ThinkNode_FleshbeastBehaviorPriority">
       <subNodes>
         <li Class="FB.JobGiver_FleshbeastEnterPortalDuty" />
+        <li Class="ThinkNode_Subtree">
+          <treeDef>LordDuty</treeDef>
+        </li>
         <li Class="FB.JobGiver_SinewcallerBehavior" />
       </subNodes>
     </thinkRoot>

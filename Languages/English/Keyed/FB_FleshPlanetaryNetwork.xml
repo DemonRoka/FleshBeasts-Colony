@@ -105,7 +105,16 @@ Remaining: {1}</FB_PlanetaryNetworkOutpostOrder>
   <FB_PlanetaryNetworkAmbushesDesc>Grow ambush camps on flesh-covered tiles in the selected network. They increase hemogel extraction and gather trophies, but cannot be visited.</FB_PlanetaryNetworkAmbushesDesc>
   <FB_PlanetaryNetworkFacilitySourceRequiredDesc>Select a flesh outpost through the reserve bar before building planetary organs or ambush camps.</FB_PlanetaryNetworkFacilitySourceRequiredDesc>
   <FB_PlanetaryNetworkBuildFacility>Build {0}</FB_PlanetaryNetworkBuildFacility>
-  <FB_PlanetaryNetworkBuildFacilityDesc>Grow a facility on an unoccupied, flesh-covered tile in this network with no open local map. Cost: {1} hemogel. Tile extraction multiplier: x{2}. Once built, this territory's local map cannot be opened.</FB_PlanetaryNetworkBuildFacilityDesc>
+  <FB_PlanetaryNetworkBuildFacilityDesc>{DESCRIPTION}
+
+Cost: {COST} hemogel.{EFFECTS}
+
+Grows on an unoccupied, flesh-covered tile of this network with no open local map. Once built, this territory's local map cannot be opened.</FB_PlanetaryNetworkBuildFacilityDesc>
+  <FB_PlanetaryNetworkFacilityEffectExtraction>Hemogel extraction on this tile x{0}.</FB_PlanetaryNetworkFacilityEffectExtraction>
+  <FB_PlanetaryNetworkFacilityEffectDefense>Protects world tiles within a radius of {0}, its own tile most of all.</FB_PlanetaryNetworkFacilityEffectDefense>
+  <FB_PlanetaryNetworkFacilityEffectAmbush>Days between ambushes: {0}-{1}. The haul is richer near foreign settlements and where less flesh surrounds the camp.</FB_PlanetaryNetworkFacilityEffectAmbush>
+  <FB_PlanetaryNetworkFacilityEffectMinerals>Drains up to {0} biomass per hour. Ore is stored on site and sent to an outpost by caravan.</FB_PlanetaryNetworkFacilityEffectMinerals>
+  <FB_PlanetaryNetworkFacilityEffectTunnel>Each passage is paid for separately, from {0} hemogel and more over longer distances.</FB_PlanetaryNetworkFacilityEffectTunnel>
   <FB_PlanetaryNetworkBuildFacilityTooltip>{0}
 Cost: {1} hemogel
 Host tile extraction: x{2}</FB_PlanetaryNetworkBuildFacilityTooltip>
@@ -197,7 +206,6 @@ Beasts: {1}   Cargo: {2} stack(s), {3} / {4} kg</FB_FleshAssaultInspectCarrying>
   <FB_FleshSupplyCaravanTargetTooltip>Deliver to {0}
 Cargo: {1} kg</FB_FleshSupplyCaravanTargetTooltip>
   <FB_FleshSupplyCaravanLaunched>A supply caravan of {0} beast(s) set out with {1} stack(s) of cargo for {2}.</FB_FleshSupplyCaravanLaunched>
-  <FB_FleshSupplyCaravanArrived>A supply caravan delivered {0} stack(s) of loot to {2}. Its {1} carrier(s) dissolved into the outpost.</FB_FleshSupplyCaravanArrived>
   <FB_FleshSupplyCaravanReturned>The supply caravan came back and unloaded {0} stack(s) into the storage it left from.</FB_FleshSupplyCaravanReturned>
   <FB_FleshSupplyCaravanRerouted>The supply caravan lost its destination and is hauling the cargo back to tile {0}.</FB_FleshSupplyCaravanRerouted>
   <FB_FleshSupplyCaravanLost>A supply caravan had nowhere to unload and {0} stack(s) of loot were lost.</FB_FleshSupplyCaravanLost>

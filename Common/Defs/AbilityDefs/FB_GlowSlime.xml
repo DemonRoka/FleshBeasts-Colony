@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <AbilityDef>
+    <defName>FB_GlowSlimeSpit</defName>
+    <label>glowing slime</label>
+    <description>Spit a clot of luminous slime at a visible spot. It splashes over nearby ground and glows dimly like a weak lamp, then dries up and fades. Each spit costs a little nutrition, less for smaller bodies.</description>
+    <iconPath>UI/Abilities/GlowSlimeSpit</iconPath>
+    <cooldownTicksRange>2500</cooldownTicksRange>
+    <sendMessageOnCooldownComplete>false</sendMessageOnCooldownComplete>
+    <displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <aiCanUse>false</aiCanUse>
+    <verbProperties>
+      <verbClass>FB.Verb_AbilityGlowSlimeSpit</verbClass>
+      <warmupTime>1</warmupTime>
+      <range>14.9</range>
+      <minRange>1.9</minRange>
+      <defaultProjectile>FB_GlowSlimeProjectile</defaultProjectile>
+      <isMortar>true</isMortar>
+      <forcedMissRadius>0</forcedMissRadius>
+      <requireLineOfSight>true</requireLineOfSight>
+      <drawHighlightWithLineOfSight>true</drawHighlightWithLineOfSight>
+      <soundCast>SpitterSpit</soundCast>
+      <ai_IsWeapon>false</ai_IsWeapon>
+      <targetParams>
+        <canTargetSelf>false</canTargetSelf>
+        <canTargetPawns>false</canTargetPawns>
+        <canTargetBuildings>false</canTargetBuildings>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetItems>false</canTargetItems>
+        <canTargetCorpses>false</canTargetCorpses>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="FB.CompProperties_AbilityGlowSlimeSpit">
+        <nutritionFraction>0.05</nutritionFraction>
+      </li>
+    </comps>
+  </AbilityDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>FB_GlowSlimeProjectile</defName>
+    <label>glowing slime clot</label>
+    <graphicData>
+      <graphicClass>Graphic_Single_AgeSecs</graphicClass>
+      <texPath>Things/Projectile/FleshmassSpitterProjectileSheet</texPath>
+      <drawSize>(.6, .6)</drawSize>
+      <shaderType>MoteGlow</shaderType>
+      <color>(110,255,215,255)</color>
+    </graphicData>
+    <thingClass>FB.Projectile_GlowSlime</thingClass>
+    <projectile>
+      <useGraphicClass>True</useGraphicClass>
+      <shadowSize>0.6</shadowSize>
+      <damageDef>Blunt</damageDef>
+      <damageAmountBase>0</damageAmountBase>
+      <spinRate>20</spinRate>
+      <speed>30</speed>
+      <arcHeightFactor>1</arcHeightFactor>
+    </projectile>
+    <modExtensions>
+      <li Class="FB.GlowSlimeSplashExtension">
+        <slimeDef>FB_GlowSlime</slimeDef>
+        <radius>1.9</radius>
+        <maxCells>7</maxCells>
+      </li>
+    </modExtensions>
+  </ThingDef>
+  <ThingDef>
+    <defName>FB_GlowSlime</defName>
+    <label>glowing slime</label>
+    <description>A puddle of luminous slime. It gives off a dim glow and dries up after a while.</description>
+    <thingClass>FB.GlowSlime</thingClass>
+    <category>Attachment</category>
+    <tickerType>Rare</tickerType>
+    <altitudeLayer>Filth</altitudeLayer>
+    <drawerType>MapMeshOnly</drawerType>
+    <useHitPoints>false</useHitPoints>
+    <selectable>false</selectable>
+    <rotatable>false</rotatable>
+    <graphicData>
+      <graphicClass>Graphic_Cluster</graphicClass>
+      <texPath>Things/Filth/Spatter</texPath>
+      <shaderType>Transparent</shaderType>
+      <color>(110,255,215,235)</color>
+      <drawSize>(1.1, 1.1)</drawSize>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(70,200,165,0)</glowColor>
+      </li>
+    </comps>
+    <modExtensions>
+      <li Class="FB.GlowSlimeExtension">
+        <lifetimeTicks>30000</lifetimeTicks>
+      </li>
+    </modExtensions>
+  </ThingDef>
+</Defs>

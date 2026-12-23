@@ -18,6 +18,10 @@
   <FB_FleshAssaultCaravanTitle>Караван возврата</FB_FleshAssaultCaravanTitle>
   <FB_FleshAssaultCaravanBeastsTab>Твари</FB_FleshAssaultCaravanBeastsTab>
   <FB_FleshAssaultCaravanBeastsSection>Твари стаи</FB_FleshAssaultCaravanBeastsSection>
+  <FB_FleshAssaultCaravanPrisonersTab>Пленники</FB_FleshAssaultCaravanPrisonersTab>
+  <FB_FleshAssaultCaravanPrisonersSection>Упавшие враги, рабы поработителей и пленники</FB_FleshAssaultCaravanPrisonersSection>
+  <FB_FleshStasisHeld>Запечатан для перевозки: без голода, кровотечения и заражения. Отсчёт начнётся, когда существо окажется на карте.</FB_FleshStasisHeld>
+  <FB_FleshStasisWearsOff>Спадёт через {0}.</FB_FleshStasisWearsOff>
   <FB_FleshAssaultCaravanCountTip>Сколько унести с поля боя.</FB_FleshAssaultCaravanCountTip>
   <FB_FleshAssaultCaravanMass>Груз: {0} / {1} кг</FB_FleshAssaultCaravanMass>
   <FB_FleshAssaultCaravanMassTip>Каждая тварь тащит {0} кг на единицу размера тела. Оглушённые и раненные до потери сознания твари не несут ничего.</FB_FleshAssaultCaravanMassTip>
@@ -47,8 +51,10 @@
   <FB_FleshAssaultInspectHalted>Стоит на месте по приказу.</FB_FleshAssaultInspectHalted>
   <FB_FleshAssaultInspectEta>Дойдёт через: {0}</FB_FleshAssaultInspectEta>
   <FB_FleshAssaultRetargetLabel>Сменить цель</FB_FleshAssaultRetargetLabel>
-  <FB_FleshAssaultRetargetDesc>Выбрать другое поселение: стая развернётся и пойдёт на него, даже если уже возвращается с добычей. В ручном бою груз стаи ложится у края карты, откуда она вошла, и его можно снова забрать караваном возврата. В автоматическом бою груз остаётся при стае и теряется вместе с ней при поражении. После боя стая сама возвращается в свой аванпост.</FB_FleshAssaultRetargetDesc>
+  <FB_FleshAssaultRetargetDesc>Выбрать другое поселение или отряд выжигателей: стая развернётся и пойдёт туда, даже если уже возвращается из боя с добычей и пленниками. В ручном бою груз стаи вместе с пленниками ложится у края карты, откуда она вошла, и его можно снова забрать караваном возврата. В автоматическом бою груз остаётся при стае и теряется вместе с ней при поражении. После боя стая сама возвращается в свой аванпост.</FB_FleshAssaultRetargetDesc>
   <FB_FleshAssaultRetargetTooltip>{0}: оборона {1}, сила стаи {2}</FB_FleshAssaultRetargetTooltip>
+  <FB_FleshAssaultRetargetDefenseTooltip>Отряд выжигателей ({0}): {1} очков, сила стаи {2}</FB_FleshAssaultRetargetDefenseTooltip>
+  <FB_FleshAssaultRetargetedDefense>Стая развернулась отбивать выжигателей на клетке {0}.</FB_FleshAssaultRetargetedDefense>
   <FB_FleshAssaultRetargeted>Стая развернулась на «{0}».</FB_FleshAssaultRetargeted>
   <FB_FleshAssaultReturnLabel>Вернуться...</FB_FleshAssaultReturnLabel>
   <FB_FleshAssaultReturnDesc>Прервать поход и вернуться в свой аванпост или выбрать другой. Твари и добыча осядут в выбранном аванпосте, и он станет для стаи домом.</FB_FleshAssaultReturnDesc>

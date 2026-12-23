@@ -9,6 +9,7 @@
           <treeDef>LordDuty</treeDef>
         </li>
         <li Class="FB.JobGiver_BurdenBlobLoadAndEnterPortal" />
+        <li Class="FB.JobGiver_BurdenBlobLoadTransporter" />
         <li Class="FB.JobGiver_BurdenBlobRefillAtHeart">
           <searchRadius>220</searchRadius>
           <jobExpiryInterval>1800</jobExpiryInterval>

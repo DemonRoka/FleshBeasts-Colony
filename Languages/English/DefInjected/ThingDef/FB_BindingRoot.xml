@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<FB_BindingRoot.label>binding root</FB_BindingRoot.label>
-	<FB_BindingRoot.description>A root organ that lashes a tendril onto nearby outsiders and holds them in place. Several roots on one target slow it down further, and three bind it completely. Struggling targets damage a random root holding them; a root that drops below half health loses its tendril until it regrows.</FB_BindingRoot.description>
+	<FB_BindingRoot.description>A root organ that lashes a tendril onto nearby outsiders and holds them in place. Several roots on one target slow it down further. The heavier the target, the more roots it takes: three bind a human completely, a thrumbo needs twelve, a squirrel just one. Struggling targets damage a random root holding them, even when bound completely, though then with only 30% of their force; a root that drops below half health loses its tendril until it regrows.</FB_BindingRoot.description>
 	<FB_BindingRootEmbryo.label>binding root embryo</FB_BindingRootEmbryo.label>
 	<FB_BindingRootEmbryo.description>An immature root organ that will grow into a binding root.</FB_BindingRootEmbryo.description>
 </LanguageData>

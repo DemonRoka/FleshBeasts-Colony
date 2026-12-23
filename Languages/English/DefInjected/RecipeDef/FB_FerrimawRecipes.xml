@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FB_FerrimawSmeltWeapon.label>chew down weapon</FB_FerrimawSmeltWeapon.label>
+  <FB_FerrimawSmeltWeapon.description>The ferrimaw grinds a weapon down and leaves behind about 15% of the materials it was made from.</FB_FerrimawSmeltWeapon.description>
+  <FB_FerrimawSmeltWeapon.jobString>Chewing weapon.</FB_FerrimawSmeltWeapon.jobString>
+  <FB_FerrimawSmeltApparel.label>chew down apparel</FB_FerrimawSmeltApparel.label>
+  <FB_FerrimawSmeltApparel.description>The ferrimaw grinds metallic apparel down and leaves behind about 15% of the materials it was made from.</FB_FerrimawSmeltApparel.description>
+  <FB_FerrimawSmeltApparel.jobString>Chewing apparel.</FB_FerrimawSmeltApparel.jobString>
+  <FB_FerrimawChewSlag.label>chew slag</FB_FerrimawChewSlag.label>
+  <FB_FerrimawChewSlag.description>The ferrimaw chews a slag chunk and spits out 15 steel.</FB_FerrimawChewSlag.description>
+  <FB_FerrimawChewSlag.jobString>Chewing slag.</FB_FerrimawChewSlag.jobString>
+  <FB_FerrimawSteelToBioferrite.label>work steel into bioferrite</FB_FerrimawSteelToBioferrite.label>
+  <FB_FerrimawSteelToBioferrite.description>The ferrimaw swallows 8 steel and extrudes 1 bioferrite from its ferric gut.</FB_FerrimawSteelToBioferrite.description>
+  <FB_FerrimawSteelToBioferrite.jobString>Working steel into bioferrite.</FB_FerrimawSteelToBioferrite.jobString>
+  <FB_FerrimawDestroyItem.label>destroy item</FB_FerrimawDestroyItem.label>
+  <FB_FerrimawDestroyItem.description>The ferrimaw chews a weapon or apparel into nothing. It yields no resources, but works on items that cannot be smelted.</FB_FerrimawDestroyItem.description>
+  <FB_FerrimawDestroyItem.jobString>Destroying item.</FB_FerrimawDestroyItem.jobString>
+  <FB_FerrimawShredMechanoid.label>shred mechanoid</FB_FerrimawShredMechanoid.label>
+  <FB_FerrimawShredMechanoid.description>The ferrimaw tears a dead mechanoid apart and recovers about three quarters of its salvage.</FB_FerrimawShredMechanoid.description>
+  <FB_FerrimawShredMechanoid.jobString>Shredding mechanoid.</FB_FerrimawShredMechanoid.jobString>
+</LanguageData>

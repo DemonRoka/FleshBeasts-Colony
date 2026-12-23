@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<WorkGiverDef>
+		<defName>FB_TakeDownedPrisonerToBed</defName>
+		<label>take downed prisoners to bed</label>
+		<giverClass>FB.WorkGiver_TakeDownedPrisonerToBed</giverClass>
+		<verb>take to bed</verb>
+		<gerund>taking to bed</gerund>
+		<priorityInType>90</priorityInType>
+		<requiredCapacities>
+			<li>Manipulation</li>
+		</requiredCapacities>
+		<canBeDoneByMechs>false</canBeDoneByMechs>
+	</WorkGiverDef>
+</Defs>

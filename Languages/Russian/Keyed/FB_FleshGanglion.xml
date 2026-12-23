@@ -34,7 +34,7 @@
   <FB_GanglionQuotasColumnQuota>Нужно</FB_GanglionQuotasColumnQuota>
   <FB_GanglionQuotasCost>{0} гемогеля</FB_GanglionQuotasCost>
   <FB_GanglionAutoDefenseLabel>Автооборона</FB_GanglionAutoDefenseLabel>
-  <FB_GanglionAutoDefenseDesc>Если выжигатели стоят на плотяном покрове и против них ещё никто не выступил, ганглий ищет ближайший аванпост своей зоны с достаточным гарнизоном. Требуемый перевес: {0}.\n\nПодходящий гарнизон отправляется в бой, который рассчитывается автоматически. Если сил не хватает ни у одного аванпоста, ганглий предупреждает об этом и никого не отправляет.</FB_GanglionAutoDefenseDesc>
+  <FB_GanglionAutoDefenseDesc>Если выжигатели стоят на плотяном покрове в зоне ганглия и против них ещё никто не выступил, ганглий ищет ближайший аванпост той же зоны с достаточным гарнизоном. Выжигатели за пределами зоны остаются вам и другим ганглиям. Требуемый перевес: {0}.\n\nПодходящий гарнизон отправляется в бой, который рассчитывается автоматически. Если сил не хватает ни у одного аванпоста, ганглий предупреждает об этом и никого не отправляет.</FB_GanglionAutoDefenseDesc>
   <FB_GanglionDefenseShortfall>Ганглию «{0}» нечем отбить выжигателей на клетке {1}. Нужна сила {2}, у самого сильного гарнизона зоны {3}.</FB_GanglionDefenseShortfall>
   <FB_GanglionColumnDefense>Оборона</FB_GanglionColumnDefense>
   <FB_GanglionColumnDefenseTip>Может ли ганглий отправлять гарнизон этого аванпоста против выжигателей.</FB_GanglionColumnDefenseTip>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="ApparelNoQualityBase">
+		<defName>FB_NeuronSuppressorPack</defName>
+		<label>neural suppressor pack</label>
+		<description>A portable neural suppressor worn on the back. While the wearer is on their feet, grasping tendrils and binding roots cannot take hold of them. It shields nobody else and does nothing for a downed wearer.</description>
+		<techLevel>Industrial</techLevel>
+		<graphicData>
+			<texPath>Things/Pawn/FB_Humanlike/Apparel/NeuronSuppressorPack/NeuronSuppressorPack</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.75</drawSize>
+		</graphicData>
+		<smeltable>false</smeltable>
+		<statBases>
+			<Mass>3</Mass>
+			<Flammability>0.4</Flammability>
+			<MarketValue>200</MarketValue>
+			<EquipDelay>2</EquipDelay>
+		</statBases>
+		<tradeability>Sellable</tradeability>
+		<tradeTags>
+			<li>Clothing</li>
+			<li>Armor</li>
+		</tradeTags>
+		<thingSetMakerTags>
+			<li>NeuronSuppressorRaidersOnly</li>
+		</thingSetMakerTags>
+		<thingCategories>
+			<li>ApparelUtility</li>
+		</thingCategories>
+		<generateCommonality>0</generateCommonality>
+		<generateAllowChance>0</generateAllowChance>
+		<allowedArchonexusCount>1</allowedArchonexusCount>
+		<apparel>
+			<wornGraphicPath>Things/Pawn/FB_Humanlike/Apparel/NeuronSuppressorPack/NeuronSuppressorPack</wornGraphicPath>
+			<wornGraphicData>
+				<renderUtilityAsPack>true</renderUtilityAsPack>
+				<north>
+					<offset>(0,-0.15)</offset>
+				</north>
+				<east>
+					<offset>(-0.35,-0.05)</offset>
+				</east>
+				<west>
+					<offset>(0.35,-0.05)</offset>
+				</west>
+				<male>
+					<scale>(0.5,0.5)</scale>
+				</male>
+				<female>
+					<scale>(0.5,0.5)</scale>
+				</female>
+				<thin>
+					<scale>(0.5,0.5)</scale>
+				</thin>
+				<hulk>
+					<scale>(0.6,0.6)</scale>
+				</hulk>
+				<fat>
+					<scale>(0.6,0.6)</scale>
+				</fat>
+			</wornGraphicData>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<careIfWornByCorpse>false</careIfWornByCorpse>
+			<careIfDamaged>false</careIfDamaged>
+			<wearPerDay>0</wearPerDay>
+			<canBeGeneratedToSatisfyWarmth>false</canBeGeneratedToSatisfyWarmth>
+			<canBeGeneratedToSatisfyVacuumResistance>false</canBeGeneratedToSatisfyVacuumResistance>
+			<canBeGeneratedToSatisfyToxicEnvironmentResistance>false</canBeGeneratedToSatisfyToxicEnvironmentResistance>
+			<canBeDesiredForIdeo>false</canBeDesiredForIdeo>
+			<bodyPartGroups>
+				<li>Waist</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Belt</li>
+			</layers>
+			<developmentalStageFilter>Child, Adult</developmentalStageFilter>
+		</apparel>
+		<comps>
+			<li Class="FB.CompProperties_NeuronSuppressorPack">
+				<raidEarliestDay>15</raidEarliestDay>
+				<raidCarrierFraction>0.25</raidCarrierFraction>
+				<raidMinTechLevel>Industrial</raidMinTechLevel>
+			</li>
+		</comps>
+	</ThingDef>
+
+</Defs>

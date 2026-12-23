@@ -10,6 +10,7 @@
   <FB_CarapaceExcavatorRegrowAtHeart.reportString>отращивает копательные пластины.</FB_CarapaceExcavatorRegrowAtHeart.reportString>
   <FB_CocoonbackCapturePawn.reportString>запечатывает TargetA внутри кокона</FB_CocoonbackCapturePawn.reportString>
   <FB_CocoonbackReleasePawn.reportString>выпускает пленника</FB_CocoonbackReleasePawn.reportString>
+  <FB_FerrimawChew.reportString>пережёвывает TargetA.</FB_FerrimawChew.reportString>
   <FB_FerrimawConsumeSteel.reportString>поглощает металл.</FB_FerrimawConsumeSteel.reportString>
   <FB_FinishFrame.reportString>строит TargetA.</FB_FinishFrame.reportString>
   <FB_FleshColonyConsumeHemogelAtHeart.reportString>поглощает гемогель из TargetA.</FB_FleshColonyConsumeHemogelAtHeart.reportString>
@@ -41,5 +42,6 @@
   <FB_CarryToVoiceOrgan.reportString>несёт TargetB в TargetA.</FB_CarryToVoiceOrgan.reportString>
   <FB_CarryCarriedPawnToVoiceOrgan.reportString>помещает TargetB в TargetA.</FB_CarryCarriedPawnToVoiceOrgan.reportString>
   <FB_CarryCarriedPawnToSynapseCore.reportString>помещает TargetB в TargetA.</FB_CarryCarriedPawnToSynapseCore.reportString>
+  <FB_CarryCarriedPawnToReceiver.reportString>помещает TargetB в TargetA.</FB_CarryCarriedPawnToReceiver.reportString>
   <FB_DecentralizedOrganismMerge.reportString>сливается с TargetA.</FB_DecentralizedOrganismMerge.reportString>
 </LanguageData>

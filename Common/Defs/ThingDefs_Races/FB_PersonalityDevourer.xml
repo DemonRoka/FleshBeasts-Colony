@@ -9,7 +9,6 @@
     </researchPrerequisites>
     <hiddenWhileUndiscovered>false</hiddenWhileUndiscovered>
     <tradeability>None</tradeability>
-    <uiIconPath>Things/Pawn/FB_PersonalityDevourer/PersonalityDevourer_MenuIcon</uiIconPath>
     <statBases>
       <MoveSpeed>2.35</MoveSpeed>
       <ComfyTemperatureMin>-35</ComfyTemperatureMin>

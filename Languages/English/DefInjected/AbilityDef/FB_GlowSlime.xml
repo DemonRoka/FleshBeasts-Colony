@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FB_GlowSlimeSpit.label>glowing slime</FB_GlowSlimeSpit.label>
+  <FB_GlowSlimeSpit.description>Spit a clot of luminous slime at a visible spot. It splashes over nearby ground and glows dimly like a weak lamp, then dries up and fades. Each spit costs a little nutrition, less for smaller bodies.</FB_GlowSlimeSpit.description>
+</LanguageData>

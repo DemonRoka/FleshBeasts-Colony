@@ -4,4 +4,6 @@
 	<FB_SynapseCoreLoadCarriedPawn>Поместить {PAWN_labelShort} в {BUILDING_label}</FB_SynapseCoreLoadCarriedPawn>
 	<FB_SynapseCorePawnAlreadyReserved>{PAWN_labelShort} уже назначен в другое синаптическое ядро.</FB_SynapseCorePawnAlreadyReserved>
 	<FB_SynapseCoreResearchHemogelConsumption>Расход гемогеля на исследование: {0}/ч</FB_SynapseCoreResearchHemogelConsumption>
+	<FB_SynapseCoreEjectedLabor>У {PAWN_labelShort} начались роды, и синаптическое ядро выпустило пешку.</FB_SynapseCoreEjectedLabor>
+	<FB_SynapseCoreEjectedStarving>Синаптическое ядро выпустило {PAWN_labelShort}: в сети гемогеля не осталось питания, чтобы кормить пешку.</FB_SynapseCoreEjectedStarving>
 </LanguageData>

@@ -40,4 +40,5 @@
 	<FB_GraspingPolicy_RelationNeutral>Нейтрал</FB_GraspingPolicy_RelationNeutral>
 	<FB_GraspingPolicy_RelationUnknown>Неизвестно</FB_GraspingPolicy_RelationUnknown>
 	<FB_GraspingTendrils_Suppressed>Здесь подавлены нейроны</FB_GraspingTendrils_Suppressed>
+	<FB_GraspingTendrils_SuppressorPack>{0} носит ранец-подавитель. Щупальца схватят носителя, только если он упадёт.</FB_GraspingTendrils_SuppressorPack>
 </LanguageData>

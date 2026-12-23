@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FB_ReceiverAlreadyAssigned>{PAWN_labelShort} is already assigned to a brood matrix.</FB_ReceiverAlreadyAssigned>
+	<FB_BroodMatrixReceiverOccupant>capsule</FB_BroodMatrixReceiverOccupant>
+	<FB_BroodMatrixReceiverDonor>donor</FB_BroodMatrixReceiverDonor>
+</LanguageData>

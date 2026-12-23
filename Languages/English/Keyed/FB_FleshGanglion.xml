@@ -34,7 +34,7 @@ Cost: {1} hemogel.</FB_GanglionGrowDesc>
   <FB_GanglionQuotasColumnQuota>Target</FB_GanglionQuotasColumnQuota>
   <FB_GanglionQuotasCost>{0} hemogel</FB_GanglionQuotasCost>
   <FB_GanglionAutoDefenseLabel>Auto-defense</FB_GanglionAutoDefenseLabel>
-  <FB_GanglionAutoDefenseDesc>If a burn party camps on flesh cover and no force is already marching against it, the ganglion finds the nearest outpost in its area with a strong enough garrison. Required strength advantage: {0}.\n\nAn eligible garrison is sent to fight, and combat resolves automatically. If no outpost is strong enough, the ganglion warns you and sends no one.</FB_GanglionAutoDefenseDesc>
+  <FB_GanglionAutoDefenseDesc>If a burn party camps on flesh cover within the ganglion's area and no force is already marching against it, the ganglion finds the nearest outpost in the same area with a strong enough garrison. Burn parties beyond the area are left to you and to other ganglia. Required strength advantage: {0}.\n\nAn eligible garrison is sent to fight, and combat resolves automatically. If no outpost is strong enough, the ganglion warns you and sends no one.</FB_GanglionAutoDefenseDesc>
   <FB_GanglionDefenseShortfall>Ganglion {0} cannot drive off the burn party on tile {1}. It needs {2} strength, the strongest garrison in its zone has {3}.</FB_GanglionDefenseShortfall>
   <FB_GanglionColumnDefense>Defense</FB_GanglionColumnDefense>
   <FB_GanglionColumnDefenseTip>Whether the ganglion may send this outpost's garrison against burn parties.</FB_GanglionColumnDefenseTip>

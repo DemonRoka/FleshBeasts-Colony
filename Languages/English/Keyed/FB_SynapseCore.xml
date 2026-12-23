@@ -4,4 +4,6 @@
 	<FB_SynapseCoreLoadCarriedPawn>Place {PAWN_labelShort} into {BUILDING_label}</FB_SynapseCoreLoadCarriedPawn>
 	<FB_SynapseCorePawnAlreadyReserved>{PAWN_labelShort} is already reserved for another synapse core.</FB_SynapseCorePawnAlreadyReserved>
 	<FB_SynapseCoreResearchHemogelConsumption>Research hemogel demand: {0}/h</FB_SynapseCoreResearchHemogelConsumption>
+	<FB_SynapseCoreEjectedLabor>{PAWN_labelShort} went into labor and was released from the synapse core.</FB_SynapseCoreEjectedLabor>
+	<FB_SynapseCoreEjectedStarving>{PAWN_labelShort} was released from the synapse core: the hemogel network has no nutrition left to feed them.</FB_SynapseCoreEjectedStarving>
 </LanguageData>

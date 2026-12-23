@@ -40,4 +40,5 @@
   <FB_GraspingPolicy_RelationNeutral>Neutral</FB_GraspingPolicy_RelationNeutral>
   <FB_GraspingPolicy_RelationUnknown>Unknown</FB_GraspingPolicy_RelationUnknown>
   <FB_GraspingTendrils_Suppressed>Neurons suppressed here</FB_GraspingTendrils_Suppressed>
+  <FB_GraspingTendrils_SuppressorPack>{0} wears a neural suppressor pack. Tendrils can only grasp the wearer once downed.</FB_GraspingTendrils_SuppressorPack>
 </LanguageData>

@@ -4,7 +4,7 @@
 	<ThingDef ParentName="BuildingColonyFleshBase">
 		<defName>FB_BindingRoot</defName>
 		<label>binding root</label>
-		<description>A root organ that lashes a tendril onto nearby outsiders and holds them in place. Several roots on one target slow it down further. The heavier the target, the more roots it takes: three bind a human completely, a thrumbo needs twelve, a squirrel just one. Struggling targets damage a random root holding them; a root that drops below half health loses its tendril until it regrows.</description>
+		<description>A root organ that lashes a tendril onto nearby outsiders and holds them in place. Several roots on one target slow it down further. The heavier the target, the more roots it takes: three bind a human completely, a thrumbo needs twelve, a squirrel just one. Struggling targets damage a random root holding them, even when bound completely, though then with only 30% of their force; a root that drops below half health loses its tendril until it regrows.</description>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<size>(1,1)</size>
 		<statBases>

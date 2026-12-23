@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
 	<FB.FleshbeastMassZoneSettingsDef>
 		<defName>FB_FleshbeastMassZoneSettings</defName>
@@ -45,14 +45,11 @@
 			<li>FB_SymbioHead</li>
 			<li>FB_AcidSpitlingKind</li>
 			<li>FB_BileburstPodlingKind</li>
-			<li>FB_CarapaceExcavatorKind</li>
 			<li>FB_CortexMiteKind</li>
 			<li>FB_DenseWeaver</li>
-			<li>FB_FerrimawKind</li>
 			<li>FB_Rotlarva</li>
 			<li>FB_ScrapmeldNestlingKind</li>
 			<li>FB_Shardlings</li>
-			<li>FB_SinewcallerKind</li>
 			<li>FB_StingmiteKind</li>
 			<li>FB_TentacleTurret</li>
 			<li>FB_PsyoffshootKind</li>

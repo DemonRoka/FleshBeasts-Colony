@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <RecipeDef Name="FB_FerrimawRecipeBase" Abstract="True">
+    <workAmount>400</workAmount>
+    <effectWorking>Smelt</effectWorking>
+    <soundWorking>Recipe_Smelt</soundWorking>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FB_FerrimawRecipeBase">
+    <defName>FB_FerrimawSmeltWeapon</defName>
+    <label>chew down weapon</label>
+    <description>The ferrimaw grinds a weapon down and leaves behind about 15% of the materials it was made from.</description>
+    <jobString>Chewing weapon.</jobString>
+    <workAmount>1600</workAmount>
+    <modExtensions>
+      <li Class="FB.FerrimawRecipeExtension">
+        <mode>Smelt</mode>
+        <fraction>0.15</fraction>
+      </li>
+    </modExtensions>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+      </categories>
+      <specialFiltersToDisallow>
+        <li>AllowNonSmeltableWeapons</li>
+      </specialFiltersToDisallow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowSmeltable</li>
+      <li>AllowBurnableWeapons</li>
+      <li>AllowNonBurnableWeapons</li>
+    </forceHiddenSpecialFilters>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FB_FerrimawRecipeBase">
+    <defName>FB_FerrimawSmeltApparel</defName>
+    <label>chew down apparel</label>
+    <description>The ferrimaw grinds metallic apparel down and leaves behind about 15% of the materials it was made from.</description>
+    <jobString>Chewing apparel.</jobString>
+    <workAmount>1600</workAmount>
+    <modExtensions>
+      <li Class="FB.FerrimawRecipeExtension">
+        <mode>Smelt</mode>
+        <fraction>0.15</fraction>
+      </li>
+    </modExtensions>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Apparel</li>
+      </categories>
+      <specialFiltersToDisallow>
+        <li>AllowNonSmeltableApparel</li>
+      </specialFiltersToDisallow>
+    </fixedIngredientFilter>
+    <forceHiddenSpecialFilters>
+      <li>AllowSmeltableApparel</li>
+      <li>AllowBurnableApparel</li>
+      <li>AllowNonBurnableApparel</li>
+    </forceHiddenSpecialFilters>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FB_FerrimawRecipeBase">
+    <defName>FB_FerrimawChewSlag</defName>
+    <label>chew slag</label>
+    <description>The ferrimaw chews a slag chunk and spits out 15 steel.</description>
+    <jobString>Chewing slag.</jobString>
+    <modExtensions>
+      <li Class="FB.FerrimawRecipeExtension">
+        <mode>Products</mode>
+      </li>
+    </modExtensions>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ChunkSlagSteel</li>
+            <li>ChunkMechanoidSlag</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <products>
+      <Steel>15</Steel>
+    </products>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>ChunkSlagSteel</li>
+        <li>ChunkMechanoidSlag</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FB_FerrimawRecipeBase">
+    <defName>FB_FerrimawSteelToBioferrite</defName>
+    <label>work steel into bioferrite</label>
+    <description>The ferrimaw swallows 8 steel and extrudes 1 bioferrite from its ferric gut.</description>
+    <jobString>Working steel into bioferrite.</jobString>
+    <workAmount>600</workAmount>
+    <modExtensions>
+      <li Class="FB.FerrimawRecipeExtension">
+        <mode>Products</mode>
+      </li>
+    </modExtensions>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>8</count>
+      </li>
+    </ingredients>
+    <products>
+      <Bioferrite>1</Bioferrite>
+    </products>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Steel</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+  </RecipeDef>
+
+  <RecipeDef ParentName="FB_FerrimawRecipeBase">
+    <defName>FB_FerrimawDestroyItem</defName>
+    <label>destroy item</label>
+    <description>The ferrimaw chews a weapon or apparel into nothing. It yields no resources, but works on items that cannot be smelted.</description>
+    <jobString>Destroying item.</jobString>
+    <modExtensions>
+      <li Class="FB.FerrimawRecipeExtension">
+        <mode>Destroy</mode>
+      </li>
+    </modExtensions>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Weapons</li>
+            <li>Apparel</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+        <li>Apparel</li>
+      </categories>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>Weapons</li>
+        <li>Apparel</li>
+      </categories>
+      <disallowedThingDefs>
+        <li>Gun_DoomsdayRocket</li>
+        <li>Gun_TripleRocket</li>
+        <li>TornadoGenerator</li>
+      </disallowedThingDefs>
+    </defaultIngredientFilter>
+  </RecipeDef>
+
+
+  <RecipeDef ParentName="FB_FerrimawRecipeBase">
+    <defName>FB_FerrimawShredMechanoid</defName>
+    <label>shred mechanoid</label>
+    <description>The ferrimaw tears a dead mechanoid apart and recovers about three quarters of its salvage.</description>
+    <jobString>Shredding mechanoid.</jobString>
+    <workAmount>450</workAmount>
+    <effectWorking>ButcherMechanoid</effectWorking>
+    <soundWorking>Recipe_ButcherCorpseMechanoid</soundWorking>
+    <uiIconThing>Steel</uiIconThing>
+    <modExtensions>
+      <li Class="FB.FerrimawRecipeExtension">
+        <mode>Butcher</mode>
+        <fraction>0.75</fraction>
+      </li>
+    </modExtensions>
+    <ingredients>
+      <li>
+        <filter>
+          <categories>
+            <li>Corpses</li>
+          </categories>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <categories>
+        <li>CorpsesMechanoid</li>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">CorpsesDrone</li>
+      </categories>
+    </fixedIngredientFilter>
+    <defaultIngredientFilter>
+      <categories>
+        <li>CorpsesMechanoid</li>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">CorpsesDrone</li>
+      </categories>
+      <specialFiltersToDisallow>
+        <li MayRequire="Ludeon.RimWorld.Biotech">AllowCorpsesMechFriendly</li>
+      </specialFiltersToDisallow>
+      <specialFiltersToAllow>
+        <li MayRequire="Ludeon.RimWorld.Biotech">AllowCorpsesMechEnemy</li>
+      </specialFiltersToAllow>
+    </defaultIngredientFilter>
+  </RecipeDef>
+
+</Defs>

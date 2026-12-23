@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FB_ColonyBrain_Structure_FleshShaft_Label>Flesh shaft</FB_ColonyBrain_Structure_FleshShaft_Label>
+	<FB_ColonyBrain_Structure_FleshShaft_Desc>Grow a flesh shaft over a cave entrance or exit. The passage stays shut until it matures; then the hemogel networks of both maps merge and flesh spreads from both ends.</FB_ColonyBrain_Structure_FleshShaft_Desc>
+	<FB_ColonyBrain_Structure_FleshCrawlway_Label>Flesh crawlway</FB_ColonyBrain_Structure_FleshCrawlway_Label>
+	<FB_ColonyBrain_Structure_FleshCrawlway_Desc>Grow a narrow passage from an underground map to the surface. It comes out at the same coordinates above, or at the nearest free spot. Can only be started from below.</FB_ColonyBrain_Structure_FleshCrawlway_Desc>
+	<FB_FleshShaftNeedsPassage>Must be placed over a cave entrance or exit that has already been explored</FB_FleshShaftNeedsPassage>
+	<FB_FleshShaftAlreadyGrown>A flesh shaft already runs through this passage</FB_FleshShaftAlreadyGrown>
+	<FB_FleshShaftGrowingShut>A flesh shaft is growing here</FB_FleshShaftGrowingShut>
+	<FB_FleshShaftGrown>The flesh shaft has matured: the maps above and below now share one hemogel network.</FB_FleshShaftGrown>
+	<FB_FleshShaftDied>A flesh shaft has died. The hemogel networks above and below are separate again.</FB_FleshShaftDied>
+	<FB_FleshShaftLinkedUp>Shares hemogel with the surface</FB_FleshShaftLinkedUp>
+	<FB_FleshShaftLinkedDown>Shares hemogel with the caves below</FB_FleshShaftLinkedDown>
+	<FB_UndercaveShaftStabilized>The flesh shaft has braced the cavern. The collapse has stopped.</FB_UndercaveShaftStabilized>
+	<FB_FleshCrawlwayOnlyUnderground>Can only be grown underground, on a map with a way to the surface</FB_FleshCrawlwayOnlyUnderground>
+	<FB_FleshCrawlwayNoSurfaceCell>No free spot on the surface to come out</FB_FleshCrawlwayNoSurfaceCell>
+	<FB_FleshCrawlwayNoOtherEnd>The other end does not exist</FB_FleshCrawlwayNoOtherEnd>
+	<FB_FleshCrawlwayClimbUp>Climb to the surface</FB_FleshCrawlwayClimbUp>
+	<FB_FleshCrawlwayClimbDown>Climb underground</FB_FleshCrawlwayClimbDown>
+	<FB_FleshCrawlwayViewOther>View other end</FB_FleshCrawlwayViewOther>
+	<FB_FleshCrawlwayViewOtherDesc>Move the camera to the other end of the crawlway.</FB_FleshCrawlwayViewOtherDesc>
+	<FB_FleshCrawlwayViewPlace>View exit spot</FB_FleshCrawlwayViewPlace>
+	<FB_FleshCrawlwayViewPlaceDesc>Move the camera to the spot on the surface where the crawlway will come out. The spot may shift if something is built there before it matures.</FB_FleshCrawlwayViewPlaceDesc>
+	<FB_FleshCrawlwayOpened>A flesh crawlway has broken through to the surface.</FB_FleshCrawlwayOpened>
+	<FB_FleshCrawlwayCollapsed>A flesh crawlway has died along with its other end.</FB_FleshCrawlwayCollapsed>
+</LanguageData>

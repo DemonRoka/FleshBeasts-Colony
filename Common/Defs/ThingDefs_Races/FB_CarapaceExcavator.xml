@@ -4,7 +4,7 @@
   <ThingDef ParentName="BasePawn">
     <defName>FB_CarapaceExcavator</defName>
     <label>carapace excavator</label>
-    <description>A heavy excavation fleshbeast bred for tunnel labor. It breaks player-designated rock inside its allowed area, then returns to a colony heart to regrow worn plates through the hemogel network.</description>
+    <description>A heavy excavation fleshbeast bred for tunnel labor. It breaks player-designated rock inside its allowed area, then regrows worn plates on any living flesh, drawing on the hemogel network.</description>
     <tradeability>None</tradeability>
     <uiIconPath>Things/Pawn/FB_CarapaceExcavator/FB_CarapaceExcavator_south</uiIconPath>
     <statBases>

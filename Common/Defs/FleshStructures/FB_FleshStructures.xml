@@ -511,6 +511,32 @@
   </FB.FleshStructureDef>
 
   <FB.FleshStructureDef>
+    <defName>FB_Structure_FleshShaft</defName>
+    <embryoDef>FB_FleshShaftEmbryo</embryoDef>
+    <labelKey>FB_ColonyBrain_Structure_FleshShaft_Label</labelKey>
+    <descriptionKey>FB_ColonyBrain_Structure_FleshShaft_Desc</descriptionKey>
+    <texPath>Things/Building/FB_Organic/FleshShaft/FleshShaft</texPath>
+    <drawSize>(4,4)</drawSize>
+    <cost>500</cost>
+    <requiredResearch>FB_FleshTunneling</requiredResearch>
+    <access>FB_StructureAccess_Architect</access>
+    <fleshArchitectCategory>FB_FleshArchitect_Transport</fleshArchitectCategory>
+  </FB.FleshStructureDef>
+
+  <FB.FleshStructureDef>
+    <defName>FB_Structure_FleshCrawlway</defName>
+    <embryoDef>FB_FleshCrawlwayEmbryo</embryoDef>
+    <labelKey>FB_ColonyBrain_Structure_FleshCrawlway_Label</labelKey>
+    <descriptionKey>FB_ColonyBrain_Structure_FleshCrawlway_Desc</descriptionKey>
+    <texPath>Things/Building/FB_Organic/FleshCrawlway/FleshCrawlway</texPath>
+    <drawSize>(2.6,2.6)</drawSize>
+    <cost>250</cost>
+    <requiredResearch>FB_FleshTunneling</requiredResearch>
+    <access>FB_StructureAccess_Architect</access>
+    <fleshArchitectCategory>FB_FleshArchitect_Transport</fleshArchitectCategory>
+  </FB.FleshStructureDef>
+
+  <FB.FleshStructureDef>
     <defName>FB_Structure_CelestialUmbilicus</defName>
     <embryoDef>FB_CelestialUmbilicusEmbryo</embryoDef>
     <labelKey>FB_ColonyBrain_Structure_CelestialUmbilicus_Label</labelKey>

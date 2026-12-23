@@ -6,4 +6,5 @@
   <FB_Graftmaw_RemoveParasite>Удалить паразита</FB_Graftmaw_RemoveParasite>
   <FB_Graftmaw_RemoveParasiteNeedsImmobile>пациент должен быть своим, пленником или обездвиженным</FB_Graftmaw_RemoveParasiteNeedsImmobile>
   <FB_Graftmaw_ParasiteRemoved>{0} вырезает плотяных паразитов из {1}.</FB_Graftmaw_ParasiteRemoved>
+  <FB_Graftmaw_TendWounds>Залечить раны: {0}</FB_Graftmaw_TendWounds>
 </LanguageData>

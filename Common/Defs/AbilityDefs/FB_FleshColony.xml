@@ -47,6 +47,7 @@
           <li>FB_FleshMarshal</li>
           <li>FB_ReplicatorParasite</li>
           <li>FB_Scavenger</li>
+          <li>FB_GlowSlime</li>
           <li>FB_FleshbeastBody</li>
           <li>FB_Eater</li>
         </genesToAdd>

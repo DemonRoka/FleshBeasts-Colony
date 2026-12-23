@@ -4,7 +4,7 @@
   <ThingDef ParentName="BasePawn">
     <defName>FB_Ferrimaw</defName>
     <label>ferrimaw</label>
-    <description>A squat refinery fleshbeast with a grinding maw and a distended ferric gut. It prowls the colony's interior, swallowing loose steel whenever its hunger dips, then slowly extrudes warm nodules of bioferrite as the metal is worked through its living furnace. Ferrimaws are poor fighters but useful metabolic engines for any flesh colony that has more steel than it can meaningfully spend.</description>
+    <description>A squat refinery fleshbeast with a grinding maw and a distended ferric gut. It is a living workbench: it needs no food, and on the colony's orders it walks to the nearest scrap of metal, weapon, wreck or flat-packed furniture and chews it down on the spot, leaving a share of the material behind. Ferrimaws are poor fighters but tireless recyclers for any flesh colony that drowns in salvage.</description>
     <researchPrerequisites>
       <li>FB_AdaptiveHarvesters</li>
     </researchPrerequisites>
@@ -25,7 +25,6 @@
     <race>
       <body>FB_FerrimawBody</body>
       <baseBodySize>1.7</baseBodySize>
-      <baseHungerRate>0.15</baseHungerRate>
       <baseHealthScale>0.95</baseHealthScale>
       <lifeExpectancy>15</lifeExpectancy>
       <renderTree>Animal</renderTree>
@@ -37,7 +36,7 @@
       <canOpenFactionlessDoors>false</canOpenFactionlessDoors>
       <needsRest>false</needsRest>
       <hasGenders>false</hasGenders>
-      <foodType>OmnivoreRoughAnimal</foodType>
+      <foodType>None</foodType>
       <canBePredatorPrey>false</canBePredatorPrey>
       <bloodDef>Filth_Blood</bloodDef>
       <bloodSmearDef>Filth_BloodSmear</bloodSmearDef>
@@ -56,34 +55,23 @@
       </lifeStageAges>
     </race>
     <comps>
-      <li Class="FB.CompProperties_FerrimawMetabolism">
-        <steelPerBioferrite>8</steelPerBioferrite>
-        <foodPercentPerBioferrite>0.2</foodPercentPerBioferrite>
-        <seekSteelBelowFoodPercent>0.78</seekSteelBelowFoodPercent>
-        <urgentSeekSteelBelowFoodPercent>0.35</urgentSeekSteelBelowFoodPercent>
-        <consumeBaseDurationTicks>90</consumeBaseDurationTicks>
-        <consumeTicksPerSteel>12</consumeTicksPerSteel>
-        <failedSearchCooldownTicks>2000</failedSearchCooldownTicks>
-        <maxItemsPerConsumption>75</maxItemsPerConsumption>
-        <autoConsumeIconPath>UI/Commands/FerrimawConsumeMetal</autoConsumeIconPath>
-        <metabolismPausedHediff>FB_FerrimawMetalMetabolismPaused</metabolismPausedHediff>
-        <metalSources>
-          <li>
-            <thingDef>Steel</thingDef>
-            <steelEquivalent>1</steelEquivalent>
-          </li>
-          <li>
-            <thingDef>ChunkSlagSteel</thingDef>
-            <steelEquivalent>15</steelEquivalent>
-          </li>
-          <li>
-            <thingDef>ChunkMechanoidSlag</thingDef>
-            <steelEquivalent>15</steelEquivalent>
-          </li>
-        </metalSources>
+      <li Class="FB.CompProperties_FerrimawWorkbench">
+        <recipes>
+          <li>FB_FerrimawSmeltWeapon</li>
+          <li>FB_FerrimawSmeltApparel</li>
+          <li>FB_FerrimawChewSlag</li>
+          <li>FB_FerrimawSteelToBioferrite</li>
+          <li>FB_FerrimawShredMechanoid</li>
+          <li>FB_FerrimawDestroyItem</li>
+        </recipes>
+        <workSpeedFactor>1</workSpeedFactor>
+        <failedSearchCooldownTicks>600</failedSearchCooldownTicks>
         <wanderRadius>12</wanderRadius>
       </li>
     </comps>
+    <inspectorTabs>
+      <li>FB.ITab_FerrimawBills</li>
+    </inspectorTabs>
     <tools>
       <li>
         <label>crusher maw</label>

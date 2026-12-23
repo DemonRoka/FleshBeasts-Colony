@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <FB_FerrimawSmeltWeapon.label>переработать оружие</FB_FerrimawSmeltWeapon.label>
+  <FB_FerrimawSmeltWeapon.description>Железопасть перемалывает оружие и оставляет после себя около 15% материалов, из которых оно сделано.</FB_FerrimawSmeltWeapon.description>
+  <FB_FerrimawSmeltWeapon.jobString>Перерабатывает оружие.</FB_FerrimawSmeltWeapon.jobString>
+  <FB_FerrimawSmeltApparel.label>переработать одежду</FB_FerrimawSmeltApparel.label>
+  <FB_FerrimawSmeltApparel.description>Железопасть перемалывает металлическую одежду и оставляет после себя около 15% материалов, из которых она сделана.</FB_FerrimawSmeltApparel.description>
+  <FB_FerrimawSmeltApparel.jobString>Перерабатывает одежду.</FB_FerrimawSmeltApparel.jobString>
+  <FB_FerrimawChewSlag.label>пережевать шлак</FB_FerrimawChewSlag.label>
+  <FB_FerrimawChewSlag.description>Железопасть пережёвывает глыбу шлака и выплёвывает 15 стали.</FB_FerrimawChewSlag.description>
+  <FB_FerrimawChewSlag.jobString>Пережёвывает шлак.</FB_FerrimawChewSlag.jobString>
+  <FB_FerrimawSteelToBioferrite.label>переработать сталь в биоферрит</FB_FerrimawSteelToBioferrite.label>
+  <FB_FerrimawSteelToBioferrite.description>Железопасть проглатывает 8 стали и выдавливает из железного брюха 1 биоферрит.</FB_FerrimawSteelToBioferrite.description>
+  <FB_FerrimawSteelToBioferrite.jobString>Перерабатывает сталь в биоферрит.</FB_FerrimawSteelToBioferrite.jobString>
+  <FB_FerrimawDestroyItem.label>уничтожить вещь</FB_FerrimawDestroyItem.label>
+  <FB_FerrimawDestroyItem.description>Железопасть перемалывает оружие или одежду в ничто. Ресурсов не даёт, зато работает и с тем, что нельзя переплавить.</FB_FerrimawDestroyItem.description>
+  <FB_FerrimawDestroyItem.jobString>Уничтожает вещь.</FB_FerrimawDestroyItem.jobString>
+  <FB_FerrimawShredMechanoid.label>разорвать механоида</FB_FerrimawShredMechanoid.label>
+  <FB_FerrimawShredMechanoid.description>Железопасть раздирает мёртвого механоида и возвращает около трёх четвертей его добычи.</FB_FerrimawShredMechanoid.description>
+  <FB_FerrimawShredMechanoid.jobString>Раздирает механоида.</FB_FerrimawShredMechanoid.jobString>
+</LanguageData>

@@ -6,4 +6,5 @@
   <FB_Graftmaw_RemoveParasite>Remove parasite</FB_Graftmaw_RemoveParasite>
   <FB_Graftmaw_RemoveParasiteNeedsImmobile>the patient must be one of ours, a prisoner or incapacitated</FB_Graftmaw_RemoveParasiteNeedsImmobile>
   <FB_Graftmaw_ParasiteRemoved>{0} cut the flesh parasites out of {1}.</FB_Graftmaw_ParasiteRemoved>
+  <FB_Graftmaw_TendWounds>Stitch wounds: {0}</FB_Graftmaw_TendWounds>
 </LanguageData>

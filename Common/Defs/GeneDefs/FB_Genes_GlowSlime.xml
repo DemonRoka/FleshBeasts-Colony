@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <GeneDef ParentName="BiomassBaseGene">
+    <defName>FB_GlowSlime</defName>
+    <label>glowing slime</label>
+    <labelShortAdj>glowing</labelShortAdj>
+    <description>Carriers can spit a clot of luminous slime that splashes over nearby ground and glows like a weak lamp for half a day before it dries up. Each spit costs a little nutrition, less for smaller bodies.</description>
+    <iconPath>UI/Icons/Genes/Gene_GlowSlime</iconPath>
+    <abilities>
+      <li>FB_GlowSlimeSpit</li>
+    </abilities>
+    <descriptionHyperlinks>
+      <AbilityDef>FB_GlowSlimeSpit</AbilityDef>
+    </descriptionHyperlinks>
+    <biostatArc>1</biostatArc>
+    <biostatMet>-1</biostatMet>
+    <biostatCpx>1</biostatCpx>
+    <minAgeActive>0</minAgeActive>
+  </GeneDef>
+</Defs>

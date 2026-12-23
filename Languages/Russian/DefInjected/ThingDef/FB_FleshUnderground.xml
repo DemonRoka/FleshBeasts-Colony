@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FB_FleshShaft.label>плотяная шахта</FB_FleshShaft.label>
+	<FB_FleshShaft.description>Живой канал, проросший сквозь проход в пещеру. Связывает сети гемогеля наверху и внизу, растит плоть с обоих концов и открывает плотяного архитектора на обеих картах. Ещё она не даёт обвалиться плотяной норе. Концы гибнут вместе, но сам проход остаётся открытым.</FB_FleshShaft.description>
+	<FB_FleshShaftEmbryo.label>эмбрион плотяной шахты</FB_FleshShaftEmbryo.label>
+	<FB_FleshShaftEmbryo.description>Незрелый орган, который вырастет в плотяную шахту. Пока он не созреет, проходом под ним никто не воспользуется.</FB_FleshShaftEmbryo.description>
+	<FB_FleshCrawlway.label>плотяной лаз</FB_FleshCrawlway.label>
+	<FB_FleshCrawlway.description>Узкий живой проход, который растят из-под земли. Выходит на поверхность в точке с теми же координатами или в ближайшем свободном месте и только пропускает пешек и грузы между двумя картами. Если погибнет один конец, погибнет и другой.</FB_FleshCrawlway.description>
+	<FB_FleshCrawlwayEmbryo.label>эмбрион плотяного лаза</FB_FleshCrawlwayEmbryo.label>
+	<FB_FleshCrawlwayEmbryo.description>Незрелый орган, пробивающийся вверх, к поверхности.</FB_FleshCrawlwayEmbryo.description>
+</LanguageData>

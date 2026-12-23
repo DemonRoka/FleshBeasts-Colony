@@ -13,7 +13,7 @@
       <li>
         <bodyGraphicData>
           <texPath>Things/Pawn/FB_SegmentedBastion/SegmentedBastion</texPath>
-          <graphicClass>Graphic_Single</graphicClass>
+          <graphicClass>Graphic_Multi</graphicClass>
           <drawSize>3.2</drawSize>
         </bodyGraphicData>
       </li>

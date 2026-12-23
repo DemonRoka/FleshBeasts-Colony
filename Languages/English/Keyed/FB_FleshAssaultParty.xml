@@ -18,6 +18,10 @@ Automatic battle in: {1}</FB_FleshAssaultInspectAwaitingOrder>
   <FB_FleshAssaultCaravanTitle>Return caravan</FB_FleshAssaultCaravanTitle>
   <FB_FleshAssaultCaravanBeastsTab>Beasts</FB_FleshAssaultCaravanBeastsTab>
   <FB_FleshAssaultCaravanBeastsSection>Pack beasts</FB_FleshAssaultCaravanBeastsSection>
+  <FB_FleshAssaultCaravanPrisonersTab>Prisoners</FB_FleshAssaultCaravanPrisonersTab>
+  <FB_FleshAssaultCaravanPrisonersSection>Downed enemies, thrallbloom thralls and prisoners</FB_FleshAssaultCaravanPrisonersSection>
+  <FB_FleshStasisHeld>Sealed for transport: no hunger, bleeding or infection. The countdown starts once the creature is on a map.</FB_FleshStasisHeld>
+  <FB_FleshStasisWearsOff>Wears off in {0}.</FB_FleshStasisWearsOff>
   <FB_FleshAssaultCaravanCountTip>How much to carry off the battlefield.</FB_FleshAssaultCaravanCountTip>
   <FB_FleshAssaultCaravanMass>Cargo: {0} / {1} kg</FB_FleshAssaultCaravanMass>
   <FB_FleshAssaultCaravanMassTip>Each beast hauls {0} kg per point of body size. Downed beasts carry nothing.</FB_FleshAssaultCaravanMassTip>
@@ -47,8 +51,10 @@ Automatic battle in: {1}</FB_FleshAssaultInspectAwaitingOrder>
   <FB_FleshAssaultInspectHalted>Holding position as ordered.</FB_FleshAssaultInspectHalted>
   <FB_FleshAssaultInspectEta>Arrives in: {0}</FB_FleshAssaultInspectEta>
   <FB_FleshAssaultRetargetLabel>Change target</FB_FleshAssaultRetargetLabel>
-  <FB_FleshAssaultRetargetDesc>Choose another settlement: the pack turns around and marches on it, even if it is already returning with loot. In a manual battle the pack's cargo is left at the map edge where it entered and can be picked up again by the return caravan. In an automatic battle the cargo stays with the pack and is lost with it on defeat. After the battle the pack returns to its outpost on its own.</FB_FleshAssaultRetargetDesc>
+  <FB_FleshAssaultRetargetDesc>Choose another settlement or a burner party: the pack turns around and marches on it, even if it is already returning from a battle with loot and prisoners. In a manual battle the pack's cargo, prisoners included, is left at the map edge where it entered and can be picked up again by the return caravan. In an automatic battle the cargo stays with the pack and is lost with it on defeat. After the battle the pack returns to its outpost on its own.</FB_FleshAssaultRetargetDesc>
   <FB_FleshAssaultRetargetTooltip>{0}: defense {1}, pack strength {2}</FB_FleshAssaultRetargetTooltip>
+  <FB_FleshAssaultRetargetDefenseTooltip>Burner party ({0}): {1} points, pack strength {2}</FB_FleshAssaultRetargetDefenseTooltip>
+  <FB_FleshAssaultRetargetedDefense>The pack turned to drive off the burners on tile {0}.</FB_FleshAssaultRetargetedDefense>
   <FB_FleshAssaultRetargeted>The pack turned toward "{0}".</FB_FleshAssaultRetargeted>
   <FB_FleshAssaultReturnLabel>Return...</FB_FleshAssaultReturnLabel>
   <FB_FleshAssaultReturnDesc>Abort the march and return to the pack's outpost, or choose another one. The beasts and loot settle in the chosen outpost, which becomes the pack's home.</FB_FleshAssaultReturnDesc>

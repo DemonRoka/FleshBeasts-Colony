@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<FB_ColonyBrain_Structure_FleshShaft_Label>Плотяная шахта</FB_ColonyBrain_Structure_FleshShaft_Label>
+	<FB_ColonyBrain_Structure_FleshShaft_Desc>Вырастить плотяную шахту поверх спуска в пещеру или подъёма из неё. Пока она не созреет, проход закрыт; затем сети гемогеля обеих карт сливаются, а плоть расползается от обоих концов.</FB_ColonyBrain_Structure_FleshShaft_Desc>
+	<FB_ColonyBrain_Structure_FleshCrawlway_Label>Плотяной лаз</FB_ColonyBrain_Structure_FleshCrawlway_Label>
+	<FB_ColonyBrain_Structure_FleshCrawlway_Desc>Вырастить узкий проход из подземелья на поверхность. Он выйдет наверху в точке с теми же координатами или в ближайшем свободном месте. Растить можно только снизу.</FB_ColonyBrain_Structure_FleshCrawlway_Desc>
+	<FB_FleshShaftNeedsPassage>Нужен уже разведанный спуск в пещеру или подъём из неё</FB_FleshShaftNeedsPassage>
+	<FB_FleshShaftAlreadyGrown>Через этот проход уже проросла плотяная шахта</FB_FleshShaftAlreadyGrown>
+	<FB_FleshShaftGrowingShut>Здесь растёт плотяная шахта</FB_FleshShaftGrowingShut>
+	<FB_FleshShaftGrown>Плотяная шахта созрела: у карт наверху и внизу теперь общая сеть гемогеля.</FB_FleshShaftGrown>
+	<FB_FleshShaftDied>Плотяная шахта погибла. Сети гемогеля наверху и внизу снова разделены.</FB_FleshShaftDied>
+	<FB_FleshShaftLinkedUp>Общая сеть гемогеля с поверхностью</FB_FleshShaftLinkedUp>
+	<FB_FleshShaftLinkedDown>Общая сеть гемогеля с пещерами внизу</FB_FleshShaftLinkedDown>
+	<FB_UndercaveShaftStabilized>Плотяная шахта укрепила пещеру. Обрушение остановлено.</FB_UndercaveShaftStabilized>
+	<FB_FleshCrawlwayOnlyUnderground>Можно растить только под землёй, на карте с выходом на поверхность</FB_FleshCrawlwayOnlyUnderground>
+	<FB_FleshCrawlwayNoSurfaceCell>На поверхности нет свободного места для выхода</FB_FleshCrawlwayNoSurfaceCell>
+	<FB_FleshCrawlwayNoOtherEnd>У лаза нет второго конца</FB_FleshCrawlwayNoOtherEnd>
+	<FB_FleshCrawlwayClimbUp>Подняться наверх</FB_FleshCrawlwayClimbUp>
+	<FB_FleshCrawlwayClimbDown>Спуститься вниз</FB_FleshCrawlwayClimbDown>
+	<FB_FleshCrawlwayViewOther>Показать другой конец</FB_FleshCrawlwayViewOther>
+	<FB_FleshCrawlwayViewOtherDesc>Перевести камеру к другому концу лаза.</FB_FleshCrawlwayViewOtherDesc>
+	<FB_FleshCrawlwayViewPlace>Показать место выхода</FB_FleshCrawlwayViewPlace>
+	<FB_FleshCrawlwayViewPlaceDesc>Перевести камеру туда, где лаз выйдет на поверхность. Место сместится, если до созревания его чем-нибудь застроят.</FB_FleshCrawlwayViewPlaceDesc>
+	<FB_FleshCrawlwayOpened>Плотяной лаз пробился на поверхность.</FB_FleshCrawlwayOpened>
+	<FB_FleshCrawlwayCollapsed>Плотяной лаз погиб вместе со вторым концом.</FB_FleshCrawlwayCollapsed>
+</LanguageData>

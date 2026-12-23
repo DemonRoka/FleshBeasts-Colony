@@ -2,7 +2,12 @@
 <LanguageData>
 
   <FB_Onboarding_StepCounter>Шаг {0} из {1}</FB_Onboarding_StepCounter>
-  <FB_Onboarding_Disable>Не показывать подсказки</FB_Onboarding_Disable>
+  <FB_Onboarding_Skip>Пропустить в этой игре</FB_Onboarding_Skip>
+  <FB_Onboarding_SkipDesc>Скрывает подсказки только в этом сохранении. В следующей новой игре они появятся снова, а перезапустить их можно в любой момент в настройках мода.</FB_Onboarding_SkipDesc>
+  <FB_Onboarding_Disable>Больше не показывать</FB_Onboarding_Disable>
+  <FB_Onboarding_DisableDesc>Выключает подсказки во всех играх. Включить их обратно или перезапустить можно в настройках мода.</FB_Onboarding_DisableDesc>
+  <FB_Onboarding_Replay_Next>Следующий шаг</FB_Onboarding_Replay_Next>
+  <FB_Onboarding_Replay_Finish>Завершить</FB_Onboarding_Replay_Finish>
 
   <FB_Onboarding_Step1_Header>Вырастите: {0}</FB_Onboarding_Step1_Header>
   <FB_Onboarding_Step1_Text>Колония — единый живой организм, и его ядро — {0}.\n\nНа раннем этапе у гемогеля два основных источника. Пассивно — через живую плоть, расползающуюся по карте: выработка невелика и зависит от состояния территории. И из трупов — одно тело стоит часов пассивного впитывания. Не сжигайте и не хороните мёртвых, это ваша еда.\n\nНо переваривать добычу и строить сложные органы пока нечем: нужен {1}. «Плотяной архитектор» → вкладка «{3}» → {1}: укажите человекоподобный труп на плоти колонии и выберите место. Платит {0}, стоимость: {2} гемогеля.</FB_Onboarding_Step1_Text>
@@ -31,5 +36,10 @@
   <FB_ShowOnboardingHintsDesc>После первого сердца колонии показывает в углу экрана короткую цепочку подсказок: как колония кормится, как вырастить мозг колонии и как вырастить желудок колонии.</FB_ShowOnboardingHintsDesc>
   <FB_ShowMoonOnboardingHints>Подсказки: луна плоти</FB_ShowMoonOnboardingHints>
   <FB_ShowMoonOnboardingHintsDesc>При первом визите на луну плоти показывает в углу экрана короткую цепочку подсказок: как получить управление луной и как наладить переваривание тел в её соке. Не зависит от подсказок по развитию колонии.</FB_ShowMoonOnboardingHintsDesc>
+
+  <FB_RestartOnboarding>Пройти обучение заново</FB_RestartOnboarding>
+  <FB_RestartOnboardingDesc>Снова включает обе цепочки подсказок и запускает их заново в текущей игре. Если в колонии уже есть органы из подсказок, шаги проигрываются по очереди кнопкой «Следующий шаг». Вне игры просто включает подсказки для следующей новой игры.</FB_RestartOnboardingDesc>
+  <FB_RestartOnboardingDone>Обучение запущено заново.</FB_RestartOnboardingDone>
+  <FB_RestartOnboardingDoneMenu>Подсказки включены и появятся в следующей новой игре.</FB_RestartOnboardingDoneMenu>
 
 </LanguageData>

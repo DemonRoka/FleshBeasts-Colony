@@ -172,12 +172,6 @@
     <drawerType>MapMeshAndRealTime</drawerType>
     <tickerType>Normal</tickerType>
     <size>(3,3)</size>
-    <multipleInteractionCellOffsets>
-      <li>(0,0,-2)</li>
-      <li>(0,0,2)</li>
-      <li>(-2,0,0)</li>
-      <li>(2,0,0)</li>
-    </multipleInteractionCellOffsets>
     <statBases>
       <MaxHitPoints>400</MaxHitPoints>
       <Beauty>-22</Beauty>

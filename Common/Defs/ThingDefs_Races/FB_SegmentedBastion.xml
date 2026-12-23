@@ -19,7 +19,6 @@
       <MarketValue>1700</MarketValue>
       <MeatAmount>120</MeatAmount>
     </statBases>
-    <uiIconPath>Things/Pawn/FB_SegmentedBastion/SegmentedBastion</uiIconPath>
     <race>
       <thinkTreeMain>FB_FleshbeastStandardMain</thinkTreeMain>
       <thinkTreeConstant>FB_FleshbeastStandardConstant</thinkTreeConstant>
