@@ -15,4 +15,9 @@
   <FB_Devourer_ContainedInspect>Масса внутри: {0} / {1}. Жертв: {2}.</FB_Devourer_ContainedInspect>
   <FB_Devourer_DigestingInspect>Переваривание: осталось питательности {0}. Гемогель: {1}/ч.</FB_Devourer_DigestingInspect>
   <FB_Devourer_HemogelRate>Переваривание: {0} гемогеля/ч</FB_Devourer_HemogelRate>
+  <FB_Devourer_AutoDevourLabel>Авторежим</FB_Devourer_AutoDevourLabel>
+  <FB_Devourer_AutoDevourDesc>Поглотитель сам заглатывает врагов во время боя. Если выключить, он глотает только цели, указанные командой «Поглотить цель».</FB_Devourer_AutoDevourDesc>
+  <FB_Devourer_SpitOutLabel>Выплюнуть</FB_Devourer_SpitOutLabel>
+  <FB_Devourer_SpitOutDesc>Выпустить наружу всех живых жертв. Тела, которые уже перевариваются, останутся внутри. Авторежим приостановится: {0}.</FB_Devourer_SpitOutDesc>
+  <FB_Devourer_NoLivingVictims>Внутри нет живых жертв.</FB_Devourer_NoLivingVictims>
 </LanguageData>

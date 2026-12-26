@@ -16,6 +16,10 @@
 		<gearHealthRange>0.5~1.8</gearHealthRange>
 		<apparelMoney>200~350</apparelMoney>
 		<weaponMoney>0~0</weaponMoney>
+		<requiredWorkTags>
+			<li>Violent</li>
+			<li>Shooting</li>
+		</requiredWorkTags>
 		<initialWillRange>1~3</initialWillRange>
 		<initialResistanceRange>12~19</initialResistanceRange>
 	</PawnKindDef>
@@ -29,6 +33,10 @@
 		<gearHealthRange>0.6~1.6</gearHealthRange>
 		<apparelMoney>700~1100</apparelMoney>
 		<weaponMoney>0~0</weaponMoney>
+		<requiredWorkTags>
+			<li>Violent</li>
+			<li>Shooting</li>
+		</requiredWorkTags>
 		<initialWillRange>1~3</initialWillRange>
 		<initialResistanceRange>14~22</initialResistanceRange>
 	</PawnKindDef>
@@ -42,6 +50,10 @@
 		<gearHealthRange>0.6~1.6</gearHealthRange>
 		<apparelMoney>700~1100</apparelMoney>
 		<weaponMoney>0~0</weaponMoney>
+		<requiredWorkTags>
+			<li>Violent</li>
+			<li>Shooting</li>
+		</requiredWorkTags>
 		<initialWillRange>1~3</initialWillRange>
 		<initialResistanceRange>14~22</initialResistanceRange>
 	</PawnKindDef>

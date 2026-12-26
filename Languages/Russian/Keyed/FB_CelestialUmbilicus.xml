@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <FB_CelestialUmbilicusStartLabel>Начать отпочкование</FB_CelestialUmbilicusStartLabel>
-  <FB_CelestialUmbilicusStartDesc>Пробудить пуповину и начать рост к орбите. Запуск обращает остальные фракции против колонии и вызывает налёты. Требуется {0} единиц роста; текущий расход гемогеля — {1}/ч, максимальный — {2}/ч.</FB_CelestialUmbilicusStartDesc>
-  <FB_CelestialUmbilicusStartWarning>Пробуждение небесной пуповины нельзя отменить. Она будет получать гемогель из сети, пока не завершит {0} ед. роста. Текущий поток: {1} гемогеля/ч; максимум: {2} гемогеля/ч. Все остальные фракции станут враждебными. Продолжить?</FB_CelestialUmbilicusStartWarning>
+  <FB_CelestialUmbilicusStartDesc>Пробудить пуповину и начать рост к орбите. Запуск обращает остальные фракции против колонии и вызывает налёты, которые усиливаются по мере роста. Требуется {0} единиц роста; текущий расход гемогеля — {1}/ч, максимальный — {2}/ч.</FB_CelestialUmbilicusStartDesc>
+  <FB_CelestialUmbilicusStartWarning>Пробуждение небесной пуповины нельзя отменить. Она будет получать гемогель из сети, пока не завершит {0} ед. роста. Текущий поток: {1} гемогеля/ч; максимум: {2} гемогеля/ч. Все остальные фракции станут враждебными. Чем выше столб, тем больше отрядов приходит за один налёт, в том числе выжигатели, дренажные бригады и отряды с ретрансляторной антенной. Продолжить?</FB_CelestialUmbilicusStartWarning>
   <FB_CelestialUmbilicusAwakenedLetterLabel>Небесная пуповина пробуждена</FB_CelestialUmbilicusAwakenedLetterLabel>
   <FB_CelestialUmbilicusAwakenedLetterText>Небесная пуповина раскрыла сосудистую глотку к небу. Колонию признали планетарной заразой. Число фракций, ставших враждебными: {0}. Для завершения роста требуется {1} единиц. Текущий поток: {2} гемогеля/ч; максимум: {3} гемогеля/ч.</FB_CelestialUmbilicusAwakenedLetterText>
   <FB_CelestialUmbilicusDestroyedLetterLabel>Небесная пуповина перерублена</FB_CelestialUmbilicusDestroyedLetterLabel>
@@ -138,4 +138,8 @@
   <FB_FleshMoonSurfaceAnchorInspectCrashed>Место удара луны плоти.</FB_FleshMoonSurfaceAnchorInspectCrashed>
   <FB_FleshMoonCrashDevLabel>DEV: уронить луну плоти</FB_FleshMoonCrashDevLabel>
   <FB_FleshMoonCrashDevDesc>Немедленно уронить луну плоти на клетку поверхности под ней.</FB_FleshMoonCrashDevDesc>
+  <FB_CelestialUmbilicusInspectRaids>Отрядов в одном налёте: {0}, из них до {1} против плоти.</FB_CelestialUmbilicusInspectRaids>
+  <FB_CelestialUmbilicusInspectNextRaidStage>Усиление налётов при росте {0}%.</FB_CelestialUmbilicusInspectNextRaidStage>
+  <FB_CelestialUmbilicusRaidsEscalateLabel>Налёты на пуповину усиливаются</FB_CelestialUmbilicusRaidsEscalateLabel>
+  <FB_CelestialUmbilicusRaidsEscalateText>Небесная пуповина выросла на {0}%, и её видно за сотни километров. Враги стягивают силы, и теперь за один налёт приходит несколько отрядов ({1}).\n\nОтрядов, снаряжённых специально против плоти, — до {2}. Это могут быть выжигатели, дренажная бригада или отряд с ретрансляторной антенной.</FB_CelestialUmbilicusRaidsEscalateText>
 </LanguageData>

@@ -15,4 +15,9 @@
   <FB_Devourer_ContainedInspect>Contained mass: {0} / {1}. Victims: {2}.</FB_Devourer_ContainedInspect>
   <FB_Devourer_DigestingInspect>Digesting: {0} nutrition remaining. Hemogel: {1}/h.</FB_Devourer_DigestingInspect>
   <FB_Devourer_HemogelRate>Digestion: {0} hemogel/h</FB_Devourer_HemogelRate>
+  <FB_Devourer_AutoDevourLabel>Auto-devour</FB_Devourer_AutoDevourLabel>
+  <FB_Devourer_AutoDevourDesc>The devourer swallows enemies on its own during combat. When off, it only swallows targets chosen with the "Devour target" command.</FB_Devourer_AutoDevourDesc>
+  <FB_Devourer_SpitOutLabel>Spit out</FB_Devourer_SpitOutLabel>
+  <FB_Devourer_SpitOutDesc>Release every living victim. Bodies already being digested stay inside. Auto-devour pauses for {0}.</FB_Devourer_SpitOutDesc>
+  <FB_Devourer_NoLivingVictims>There are no living victims inside.</FB_Devourer_NoLivingVictims>
 </LanguageData>

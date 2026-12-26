@@ -82,6 +82,9 @@
         <maxResistanceDamagePerPulse>24</maxResistanceDamagePerPulse>
         <internalResistanceDamageFactor>0.5</internalResistanceDamageFactor>
         <forcedReleaseHitPointFraction>0.1</forcedReleaseHitPointFraction>
+        <autoDevourPauseAfterSpitTicks>2500</autoDevourPauseAfterSpitTicks>
+        <autoDevourIconPath>UI/Commands/DevourerAutoDevour</autoDevourIconPath>
+        <spitOutIconPath>UI/Commands/DevourerSpitOut</spitOutIconPath>
       </li>
       <li Class="CompProperties_Studiable">
         <frequencyTicks>120000</frequencyTicks>

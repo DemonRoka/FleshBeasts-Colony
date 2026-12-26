@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <FB_CelestialUmbilicusStartLabel>Start celestial budding</FB_CelestialUmbilicusStartLabel>
-  <FB_CelestialUmbilicusStartDesc>Awaken the umbilicus and begin growing toward orbit. Activation turns the other factions against the colony and triggers raids. Requires {0} growth work; current hemogel consumption is {1}/h, up to a maximum of {2}/h.</FB_CelestialUmbilicusStartDesc>
-  <FB_CelestialUmbilicusStartWarning>Awakening the celestial umbilicus cannot be cancelled. It will consume hemogel from the network until {0} growth work is complete. Current flow: {1} hemogel/h; maximum flow: {2} hemogel/h. Every non-player faction will turn hostile. Continue?</FB_CelestialUmbilicusStartWarning>
+  <FB_CelestialUmbilicusStartDesc>Awaken the umbilicus and begin growing toward orbit. Activation turns the other factions against the colony and triggers raids that escalate as it grows. Requires {0} growth work; current hemogel consumption is {1}/h, up to a maximum of {2}/h.</FB_CelestialUmbilicusStartDesc>
+  <FB_CelestialUmbilicusStartWarning>Awakening the celestial umbilicus cannot be cancelled. It will consume hemogel from the network until {0} growth work is complete. Current flow: {1} hemogel/h; maximum flow: {2} hemogel/h. Every non-player faction will turn hostile. The taller the column, the more squads join each raid, including burners, hemogel drain crews and relay antenna teams. Continue?</FB_CelestialUmbilicusStartWarning>
   <FB_CelestialUmbilicusAwakenedLetterLabel>Celestial umbilicus awakened</FB_CelestialUmbilicusAwakenedLetterLabel>
   <FB_CelestialUmbilicusAwakenedLetterText>The celestial umbilicus has opened its vascular throat to the sky. {0} factions recognize the colony as a planetary infestation and become hostile. Completing growth requires {1} units. Current flow: {2} hemogel/h; maximum: {3} hemogel/h.</FB_CelestialUmbilicusAwakenedLetterText>
   <FB_CelestialUmbilicusDestroyedLetterLabel>Celestial umbilicus severed</FB_CelestialUmbilicusDestroyedLetterLabel>
@@ -138,4 +138,8 @@
   <FB_FleshMoonSurfaceAnchorInspectCrashed>Flesh moon impact site.</FB_FleshMoonSurfaceAnchorInspectCrashed>
   <FB_FleshMoonCrashDevLabel>DEV: crash flesh moon</FB_FleshMoonCrashDevLabel>
   <FB_FleshMoonCrashDevDesc>Immediately drop the flesh moon onto the surface tile below it.</FB_FleshMoonCrashDevDesc>
+  <FB_CelestialUmbilicusInspectRaids>Squads per raid: {0}, up to {1} of them anti-flesh.</FB_CelestialUmbilicusInspectRaids>
+  <FB_CelestialUmbilicusInspectNextRaidStage>Raids escalate at {0}% growth.</FB_CelestialUmbilicusInspectNextRaidStage>
+  <FB_CelestialUmbilicusRaidsEscalateLabel>Umbilicus raids escalate</FB_CelestialUmbilicusRaidsEscalateLabel>
+  <FB_CelestialUmbilicusRaidsEscalateText>The celestial umbilicus has reached {0}% growth and can be seen for hundreds of kilometers. Your enemies are massing, and each raid now brings several squads ({1}).\n\nUp to {2} of them are equipped specifically against flesh. These can be burners, a hemogel drain crew or a relay antenna team.</FB_CelestialUmbilicusRaidsEscalateText>
 </LanguageData>

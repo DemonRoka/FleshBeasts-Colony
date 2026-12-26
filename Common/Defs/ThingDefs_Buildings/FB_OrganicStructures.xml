@@ -2720,8 +2720,47 @@
       <raidIntervalMinTicks>60000</raidIntervalMinTicks>
       <raidIntervalMaxTicks>180000</raidIntervalMaxTicks>
       <factionHostilityRefreshTicks>2500</factionHostilityRefreshTicks>
-      <factionsPerRaidWave>1</factionsPerRaidWave>
-      <raidPointsMultiplier>1.25</raidPointsMultiplier>
+      <raidStages>
+        <li>
+          <raids>1</raids>
+          <wavePointsMultiplier>1.25</wavePointsMultiplier>
+        </li>
+        <li>
+          <fromGrowth>0.2</fromGrowth>
+          <raids>2</raids>
+          <specialRaids>1</specialRaids>
+          <wavePointsMultiplier>2</wavePointsMultiplier>
+        </li>
+        <li>
+          <fromGrowth>0.4</fromGrowth>
+          <raids>2</raids>
+          <specialRaids>1</specialRaids>
+          <wavePointsMultiplier>2.5</wavePointsMultiplier>
+        </li>
+        <li>
+          <fromGrowth>0.6</fromGrowth>
+          <raids>3</raids>
+          <specialRaids>1</specialRaids>
+          <wavePointsMultiplier>3.25</wavePointsMultiplier>
+        </li>
+        <li>
+          <fromGrowth>0.8</fromGrowth>
+          <raids>3</raids>
+          <specialRaids>2</specialRaids>
+          <wavePointsMultiplier>4</wavePointsMultiplier>
+        </li>
+        <li>
+          <fromGrowth>0.95</fromGrowth>
+          <raids>4</raids>
+          <specialRaids>2</specialRaids>
+          <wavePointsMultiplier>5</wavePointsMultiplier>
+        </li>
+      </raidStages>
+      <specialRaidIncidents>
+        <li>FB_FleshContainmentRaid</li>
+        <li>FB_FleshDrainRaid</li>
+        <li>FB_FleshRelayRaid</li>
+      </specialRaidIncidents>
       <minRaidPoints>250</minRaidPoints>
       <startIconPath>UI/Commands/CelestialUmbilicusStart</startIconPath>
       <dormantTexturePath>Things/Building/FB_Organic/CelestialUmbilicus/CelestialUmbilicusDormant</dormantTexturePath>
